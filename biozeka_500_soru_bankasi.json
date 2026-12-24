@@ -6998,5 +6998,704 @@
     ],
     "answer": 0,
     "explanation": "Doğal seçilim, kalıtsal varyasyonlar üzerinde farklı üreme başarısı oluşturarak popülasyonların evrimini etkiler."
+  },  {
+    "id": "ayt-sys-01",
+    "exam": "AYT",
+    "topic": "Dolaşım sistemi",
+    "question": "Büyük kan dolaşımı kalbin hangi bölümünden başlar ve hangi bölümünde sonlanır?",
+    "options": [
+      "Sol karıncık — Sağ kulakçık",
+      "Sağ karıncık — Sol kulakçık",
+      "Sol kulakçık — Sağ karıncık",
+      "Sağ kulakçık — Sol karıncık"
+    ],
+    "answer": 0,
+    "explanation": "Oksijenlenmiş kan sol karıncıktan aortla vücuda dağılır ve kirli kan üst/alt ana toplardamarlarla sağ kulakçığa döner."
+  },
+  {
+    "id": "ayt-sys-02",
+    "exam": "AYT",
+    "topic": "Dolaşım sistemi",
+    "question": "Kalp kapakçıklarının tek yönlü açılıp kapanmasının temel işlevi nedir?",
+    "options": [
+      "Kan basıncını sıfırlamak",
+      "Kanın geriye kaçmasını engellemek",
+      "Alyuvar üretimini hızlandırmak",
+      "Aort çapını büyütmek"
+    ],
+    "answer": 1,
+    "explanation": "Kulakçık-karıncık ve yarımay kapakçıkları kanın ters yöne akışını önler."
+  },
+  {
+    "id": "ayt-sys-03",
+    "exam": "AYT",
+    "topic": "Dolaşım sistemi",
+    "question": "Kılcal damarlarda madde alışverişini açıklayan Starling hipotezine göre atardamar ucunda süzülmeyi sağlayan baskın etki hangisidir?",
+    "options": [
+      "Kan ozmotik basıncı",
+      "Kan hidrostatik basıncı",
+      "Doku sıvısı ozmotik basıncı",
+      "Lenf basıncı"
+    ],
+    "answer": 1,
+    "explanation": "Atardamar ucunda kan basıncı, kan ozmotik basıncından büyük olduğu için doku sıvısına geçiş olur."
+  },
+  {
+    "id": "ayt-sys-04",
+    "exam": "AYT",
+    "topic": "Dolaşım sistemi",
+    "question": "Aşağıdaki damarlardan hangisinde oksijen oranı diğerlerine göre daha yüksektir?",
+    "options": [
+      "Akciğer atardamarı",
+      "Üst ana toplardamar",
+      "Akciğer toplardamarı",
+      "Koroner toplardamar"
+    ],
+    "answer": 2,
+    "explanation": "Akciğer toplardamarı, alveollerde oksijenlenmiş kanı sol kulakçığa taşır."
+  },
+  {
+    "id": "ayt-sys-05",
+    "exam": "AYT",
+    "topic": "Dolaşım sistemi",
+    "question": "Kalbin kendi atım ritmini başlatan sinoatrial (SA) düğüm nerede bulunur?",
+    "options": [
+      "Sol karıncık duvarında",
+      "Sağ kulakçık duvarında",
+      "His demetinde",
+      "Purkinje liflerinde"
+    ],
+    "answer": 1,
+    "explanation": "SA düğüm sağ kulakçığın üst kısmında yer alır ve kalbin doğal pacemaker'ıdır."
+  },
+  {
+    "id": "ayt-sys-06",
+    "exam": "AYT",
+    "topic": "Dolaşım sistemi",
+    "question": "Lenf dolaşımında aşağıdakilerden hangisi bulunmaz?",
+    "options": [
+      "Lenf düğümü",
+      "Dalak",
+      "Akyuvar",
+      "Alyuvar"
+    ],
+    "answer": 3,
+    "explanation": "Normal şartlarda lenf sıvısında alyuvar ve trombosit bulunmaz; lenfositler yer alır."
+  },
+  {
+    "id": "ayt-sys-07",
+    "exam": "AYT",
+    "topic": "Dolaşım sistemi",
+    "question": "İskelet kaslarının kasılmasının toplardamarlardaki kan akışına katkısı nasıldır?",
+    "options": [
+      "Damarları büzerek kapakçıkları iptal eder",
+      "Damarları sıkıştırıp tek yönlü kapakçıklar sayesinde kanı kalbe iter",
+      "Kanın pıhtılaşmasını geciktirir",
+      "Kılcal damar duvarını kalınlaştırır"
+    ],
+    "answer": 1,
+    "explanation": "Kas kasılması toplardamarları sıkıştırır; kapakçıklar geriye dönüşü engellediği için akış kalbe yönelir."
+  },
+  {
+    "id": "ayt-sys-08",
+    "exam": "AYT",
+    "topic": "Dolaşım sistemi",
+    "question": "Aşağıdaki kan proteinlerinden hangisi kanın ozmotik basıncının korunmasında en etkilidir?",
+    "options": [
+      "Fibrinojen",
+      "Albümin",
+      "Protrombin",
+      "Hemoglobin"
+    ],
+    "answer": 1,
+    "explanation": "Albümin, plazmadaki en bol proteindir ve kolloid ozmotik basıncın temel belirleyicisidir."
+  },
+  {
+    "id": "ayt-sys-09",
+    "exam": "AYT",
+    "topic": "Solunum sistemi",
+    "question": "Gaz değişiminin gerçekleştiği alveollerin iç yüzeyinin ıslak kalmasını ve yüzey geriliminin azalmasını sağlayan yapı hangisidir?",
+    "options": [
+      "Sürfaktan",
+      "Mukus",
+      "Silia",
+      "Kıkırdak halka"
+    ],
+    "answer": 0,
+    "explanation": "Tip II alveol hücrelerinin salgıladığı sürfaktan, alveollerin çökmesini önler."
+  },
+  {
+    "id": "ayt-sys-10",
+    "exam": "AYT",
+    "topic": "Solunum sistemi",
+    "question": "Sakin soluk alma sırasında aşağıdakilerden hangisi gerçekleşir?",
+    "options": [
+      "Diyafram kası kubbeleşir",
+      "Göğüs kafesi hacmi azalır",
+      "Diyafram düzleşir ve kaburgalar yukarı-dışa hareket eder",
+      "Akciğer içi basınç atmosfer basıncının üzerine çıkar"
+    ],
+    "answer": 2,
+    "explanation": "Soluk almada diyafram ve kaburgalar arası kaslar kasılır, göğüs hacmi artar, iç basınç düşer ve hava içeri girer."
+  },
+  {
+    "id": "ayt-sys-11",
+    "exam": "AYT",
+    "topic": "Solunum sistemi",
+    "question": "Karbondioksitin kanda taşınma biçimlerinden hangisi en yüksek orana sahiptir?",
+    "options": [
+      "Plazmada çözünmüş halde",
+      "Karbaminohemoglobin olarak",
+      "Bikarbonat (HCO3-) iyonu olarak",
+      "Oksihemoglobin olarak"
+    ],
+    "answer": 2,
+    "explanation": "CO2'nin büyük bölümü alyuvarda karbonik anhidraz enzimiyle karbonik aside, oradan da HCO3-'ye dönüşüp plazmada taşınır."
+  },
+  {
+    "id": "ayt-sys-12",
+    "exam": "AYT",
+    "topic": "Solunum sistemi",
+    "question": "Bohr etkisine göre dokularda CO2 artışı ve pH düşüşü hemoglobini nasıl etkiler?",
+    "options": [
+      "Oksijene ilgisini artırır",
+      "Oksijene ilgisini azaltıp O2 bırakmasını kolaylaştırır",
+      "Hemoglobin sentezini durdurur",
+      "Karbonmonoksit bağlanmasını hızlandırır"
+    ],
+    "answer": 1,
+    "explanation": "Aktif dokularda düşük pH ve yüksek CO2, oksihemoglobin eğrisini sağa kaydırarak O2 salınımını artırır."
+  },
+  {
+    "id": "ayt-sys-13",
+    "exam": "AYT",
+    "topic": "Solunum sistemi",
+    "question": "Soluk verme sırasında akciğerlerin kendi elastik lifleri ve sürfaktan etkisiyle büzülmesine ne ad verilir?",
+    "options": [
+      "Ventilasyon",
+      "Elastik geri çekilme",
+      "Difüzyon",
+      "Perfüzyon"
+    ],
+    "answer": 1,
+    "explanation": "Kasların gevşemesiyle birlikte akciğerlerin pasif olarak hacim küçültmesi elastik geri çekilmedir."
+  },
+  {
+    "id": "ayt-sys-14",
+    "exam": "AYT",
+    "topic": "Solunum sistemi",
+    "question": "Solunum merkezinin kandaki hangi değişime karşı en duyarlı olduğu kabul edilir?",
+    "options": [
+      "O2 artışına",
+      "CO2 artışına bağlı H+/pH değişimine",
+      "Glikoz azalmasına",
+      "Üre artışına"
+    ],
+    "answer": 1,
+    "explanation": "Omurilik soğanı ve pons, kandaki CO2/H+ yükselmesini algılayarak solunum hızını ve derinliğini ayarlar."
+  },
+  {
+    "id": "ayt-sys-15",
+    "exam": "AYT",
+    "topic": "Solunum sistemi",
+    "question": "Soluk borusunda (trake) kıkırdak halkaların 'C' şeklinde ve arka tarafının açık olmasının nedeni nedir?",
+    "options": [
+      "Kan akışını hızlandırmak",
+      "Yemek borusunun genişlemesine yer açmak",
+      "Ses tellerini titreştirmek",
+      "Gaz difüzyonunu artırmak"
+    ],
+    "answer": 1,
+    "explanation": "Arka kısımdaki esnek doku, yutma sırasında yemek borusunun şişmesine olanak tanır."
+  },
+  {
+    "id": "ayt-sys-16",
+    "exam": "AYT",
+    "topic": "Solunum sistemi",
+    "question": "Yüksek irtifaya çıkan bir insanda ilk günlerde görülen fizyolojik uyum hangisidir?",
+    "options": [
+      "Alyuvar sayısının azalması",
+      "Solunum hızının ve eritropoietin salgısının artması",
+      "Hemoglobin yıkımının hızlanması",
+      "Nabzın sürekli yavaşlaması"
+    ],
+    "answer": 1,
+    "explanation": "Düşük O2 basıncı solunumu hızlandırır ve böbrekten eritropoietin salınımıyla alyuvar üretimi artar."
+  },
+  {
+    "id": "ayt-sys-17",
+    "exam": "AYT",
+    "topic": "Sinir sistemi",
+    "question": "Dinlenme halindeki bir nöronun hücre zarında iç kısmın dış kısma göre negatif olmasının temel nedeni nedir?",
+    "options": [
+      "Na+/K+ pompası ve K+ sızıntı kanalları",
+      "Ca2+ pompasının kapanması",
+      "Hücre dışı Cl- eksikliği",
+      "Miyelin kılıfın erimesi"
+    ],
+    "answer": 0,
+    "explanation": "Na+/K+ ATPaz 3 Na+ dışarı, 2 K+ içeri pompalar; K+ sızıntısı zar potansiyelini yaklaşık -70 mV'ta tutar."
+  },
+  {
+    "id": "ayt-sys-18",
+    "exam": "AYT",
+    "topic": "Sinir sistemi",
+    "question": "Aksiyon potansiyeli sırasında zarın depolarizasyonuna hangi iyonun içeri girişi yol açar?",
+    "options": [
+      "K+",
+      "Na+",
+      "HCO3-",
+      "Mg2+"
+    ],
+    "answer": 1,
+    "explanation": "Uyarı eşiği aşıldığında voltaj kapılı Na+ kanalları açılır ve Na+ hızla hücre içine girer."
+  },
+  {
+    "id": "ayt-sys-19",
+    "exam": "AYT",
+    "topic": "Sinir sistemi",
+    "question": "Miyelinli aksonlarda impuls iletiminin miyelinsiz aksonlara göre daha hızlı olmasının sebebi nedir?",
+    "options": [
+      "Ranvier boğumları arasında atlamalı iletim gerçekleşmesi",
+      "Akson çapının sıfırlanması",
+      "Nörotransmitter harcanmaması",
+      "ATP tüketiminin tamamen bitmesi"
+    ],
+    "answer": 0,
+    "explanation": "İmpuls yalnızca Ranvier boğumlarında yenilenir; bu atlamalı iletim hızı ciddi biçimde artırır."
+  },
+  {
+    "id": "ayt-sys-20",
+    "exam": "AYT",
+    "topic": "Sinir sistemi",
+    "question": "Aşağıdaki yapılardan hangisi ara beyin (diensefalon) bileşenlerinden biri değildir?",
+    "options": [
+      "Talamus",
+      "Hipotalamus",
+      "Epitalamus",
+      "Pons"
+    ],
+    "answer": 3,
+    "explanation": "Talamus, hipotalamus ve epitalamus ara beyinde; pons ise beyin sapında yer alır."
+  },
+  {
+    "id": "ayt-sys-21",
+    "exam": "AYT",
+    "topic": "Sinir sistemi",
+    "question": "Vücut sıcaklığı, açlık-tokluk ve hipofizin hormon salgısının düzenlenmesinde başrol oynayan yapı hangisidir?",
+    "options": [
+      "Beyincik",
+      "Hipotalamus",
+      "Omurilik",
+      "Korpus kallozum"
+    ],
+    "answer": 1,
+    "explanation": "Hipotalamus homeostazinin komuta merkezidir ve hipofizle doğrudan ilişkilidir."
+  },
+  {
+    "id": "ayt-sys-22",
+    "exam": "AYT",
+    "topic": "Sinir sistemi",
+    "question": "Diz kapağı refleksinde impulsun izlediği en kısa yol aşağıdakilerden hangisidir?",
+    "options": [
+      "Duyu nöronu — Beyin kabuğu — Motor nöron",
+      "Duyu nöronu — Omurilikteki motor nöron",
+      "Ara nöron — Beyincik — Duyu nöronu",
+      "Motor nöron — Talamus — Duyu nöronu"
+    ],
+    "answer": 1,
+    "explanation": "Monosinaptik refleks yayında duyu nöronu omurilikte doğrudan motor nöronla sinaps yapar."
+  },
+  {
+    "id": "ayt-sys-23",
+    "exam": "AYT",
+    "topic": "Sinir sistemi",
+    "question": "Sinaptik aralıkta nörotransmitterlerin temizlenmemesi durumunda ne olur?",
+    "options": [
+      "İmpuls tamamen durur",
+      "Alıcı nöron sürekli uyarılabilir veya duyarsızlaşabilir",
+      "Miyelin kılıf kalınlaşır",
+      "Refleks yayı kopar"
+    ],
+    "answer": 1,
+    "explanation": "Artık nörotransmitterler enzimlerle parçalanmaz veya geri alınmazsa postsinaptik zar uzun süre uyarılır."
+  },
+  {
+    "id": "ayt-sys-24",
+    "exam": "AYT",
+    "topic": "Sinir sistemi",
+    "question": "Parasempatik sinir sisteminin uyarılması aşağıdakilerden hangisine yol açar?",
+    "options": [
+      "Kalp atım hızının artması",
+      "Göz bebeğinin büyümesi",
+      "Sindirim faaliyetlerinin artması",
+      "Bronşların genişlemesi"
+    ],
+    "answer": 2,
+    "explanation": "Parasempatik sistem dinlen ve sindir modunu yönetir; sindirimi uyarır ve kalp hızını yavaşlatır."
+  },
+  {
+    "id": "ayt-sys-25",
+    "exam": "AYT",
+    "topic": "Sindirim sistemi",
+    "question": "Karbonhidratların ağızda başlayan kimyasal sindiriminde görevli enzim hangisidir?",
+    "options": [
+      "Pepsin",
+      "Tükürük amilazı",
+      "Lipaz",
+      "Tripsin"
+    ],
+    "answer": 1,
+    "explanation": "Tükürükteki amilaz (pityalin), nişasta ve glikojeni dekstrin/maltoza parçalamaya başlar."
+  },
+  {
+    "id": "ayt-sys-26",
+    "exam": "AYT",
+    "topic": "Sindirim sistemi",
+    "question": "Midede pepsinojeni aktif pepsine dönüştüren etken hangisidir?",
+    "options": [
+      "Safra tuzları",
+      "Hidroklorik asit (HCl)",
+      "Enterokinaz",
+      "Bikarbonat"
+    ],
+    "answer": 1,
+    "explanation": "Mide asidi (HCl) düşük pH sağlayarak inaktif pepsinojeni aktif pepsine çevirir."
+  },
+  {
+    "id": "ayt-sys-27",
+    "exam": "AYT",
+    "topic": "Sindirim sistemi",
+    "question": "Safra sıvısı için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Yağları sindiren güçlü enzimler içerir",
+      "Karaciğerde üretilir, safra kesesinde depolanır",
+      "Mide boşluğunu nötralize etmek için üretilir",
+      "Proteinleri amino asitlere ayırır"
+    ],
+    "answer": 1,
+    "explanation": "Safra enzim içermez; safra tuzlarıyla yağları emülsifiye eder."
+  },
+  {
+    "id": "ayt-sys-28",
+    "exam": "AYT",
+    "topic": "Sindirim sistemi",
+    "question": "İnce bağırsakta tripsinojeni aktif tripsine dönüştüren enzim hangisidir?",
+    "options": [
+      "Enterokinaz",
+      "Lipaz",
+      "Maltaz",
+      "Amilaz"
+    ],
+    "answer": 0,
+    "explanation": "İnce bağırsak mukozasındaki enterokinaz, pankreastan gelen tripsinojeni aktifler."
+  },
+  {
+    "id": "ayt-sys-29",
+    "exam": "AYT",
+    "topic": "Sindirim sistemi",
+    "question": "Uzun zincirli yağ asitleri ve monogliseritlerin emilimden sonraki taşınma yolu nedir?",
+    "options": [
+      "Kapı toplardamarı — Karaciğer",
+      "Lenf kılcalları (lakteal) — Göğüs kanalı — Sol köprücük altı toplardamarı",
+      "Böbrek toplardamarı — Akciğer",
+      "Aort — Böbrek atardamarı"
+    ],
+    "answer": 1,
+    "explanation": "Şilomikronlar lenf yoluyla dolaşıma katılır; glikoz ve amino asitler ise kan kılcallarıyla kapı toplardamarına geçer."
+  },
+  {
+    "id": "ayt-sys-30",
+    "exam": "AYT",
+    "topic": "Sindirim sistemi",
+    "question": "Gastrin hormonunun temel görevi nedir?",
+    "options": [
+      "Safra kesesini kasılmaya zorlamak",
+      "Mide bezlerinden HCl ve pepsinojen salgısını uyarmak",
+      "Pankreastan bikarbonat salgılatmak",
+      "İnce bağırsakta emilimi durdurmak"
+    ],
+    "answer": 1,
+    "explanation": "Mide mukozasından salgılanan gastrin, mide özsuyu salgısını artırır."
+  },
+  {
+    "id": "ayt-sys-31",
+    "exam": "AYT",
+    "topic": "Sindirim sistemi",
+    "question": "İnce bağırsaktaki villus ve mikrovillusların ortak işlevi nedir?",
+    "options": [
+      "Besin emilim yüzey alanını artırmak",
+      "Safra üretmek",
+      "Asit tamponlamak",
+      "Dışkıyı katılaştırmak"
+    ],
+    "answer": 0,
+    "explanation": "Katlanmalar ve mikrovilluslar emilim yüzeyini yüzlerce kat artırır."
+  },
+  {
+    "id": "ayt-sys-32",
+    "exam": "AYT",
+    "topic": "Sindirim sistemi",
+    "question": "Aşağıdaki moleküllerden hangisi sindirime uğramadan doğrudan kana/lenfe geçebilir?",
+    "options": [
+      "Nişasta",
+      "Maltoz",
+      "Glikoz",
+      "Trigliserit"
+    ],
+    "answer": 2,
+    "explanation": "Monosakkaritler sindirilmeden emilir; nişasta ve trigliseritler parçalanmalıdır."
+  },
+  {
+    "id": "ayt-sys-33",
+    "exam": "AYT",
+    "topic": "Boşaltım sistemi",
+    "question": "Nefronda kanın süzülmesi hangi iki yapı arasında gerçekleşir?",
+    "options": [
+      "Proksimal tüp — Henle kulpu",
+      "Glomerulus kılcalları — Bowman kapsülü",
+      "Distal tüp — İdrar toplama kanalı",
+      "Böbrek atardamarı — Böbrek toplardamarı"
+    ],
+    "answer": 1,
+    "explanation": "Yüksek basınçlı glomerulus kılcallarından Bowman kapsülüne süzülme gerçekleşir."
+  },
+  {
+    "id": "ayt-sys-34",
+    "exam": "AYT",
+    "topic": "Boşaltım sistemi",
+    "question": "Sağlıklı bir bireyin Bowman kapsülündeki süzüntüde aşağıdakilerden hangisi bulunmaz?",
+    "options": [
+      "Glikoz",
+      "Üre",
+      "Alyuvar ve plazma proteinleri",
+      "Sodyum iyonu"
+    ],
+    "answer": 2,
+    "explanation": "Filtrasyon bariyeri büyük proteinleri ve kan hücrelerini tutar; glikoz ve üre süzülür."
+  },
+  {
+    "id": "ayt-sys-35",
+    "exam": "AYT",
+    "topic": "Boşaltım sistemi",
+    "question": "ADH (vazopressin) hormonu nefronun hangi bölgesinde suyun geri emilimini artırır?",
+    "options": [
+      "Bowman kapsülü",
+      "Distal tüp ve idrar toplama kanalı",
+      "Glomerulus",
+      "İnen Henle kolunun ucu"
+    ],
+    "answer": 1,
+    "explanation": "ADH, toplama kanallarında suyun geri emilimini artırarak idrarı yoğunlaştırır."
+  },
+  {
+    "id": "ayt-sys-36",
+    "exam": "AYT",
+    "topic": "Boşaltım sistemi",
+    "question": "Aldosteron hormonunun böbrekteki temel etkisi nedir?",
+    "options": [
+      "Na+ geri emilimini ve K+ atılımını artırmak",
+      "Glikozun idrarla atılmasını sağlamak",
+      "Ürik asit üretimini durdurmak",
+      "Glomerulus basıncını sıfırlamak"
+    ],
+    "answer": 0,
+    "explanation": "Böbrek üstü bezi kabuğundan salınan aldosteron, Na+ tutulumunu ve K+ atılımını artırır."
+  },
+  {
+    "id": "ayt-sys-37",
+    "exam": "AYT",
+    "topic": "Boşaltım sistemi",
+    "question": "Henle kulpunun inen kolu ile çıkan kolunun su ve iyon geçirgenliği nasıldır?",
+    "options": [
+      "İkisi de suya geçirgendir",
+      "İnen kol suya geçirgen, çıkan kol suya geçirgen değildir (iyon taşır)",
+      "İnen kol iyonlara geçirgen, çıkan kol suya geçirgendir",
+      "İkisi de hiçbir madde geçirmez"
+    ],
+    "answer": 1,
+    "explanation": "İnen kol osmotik dengeyle su kaybeder; çıkan kol suya kapalıdır ve tuz taşır."
+  },
+  {
+    "id": "ayt-sys-38",
+    "exam": "AYT",
+    "topic": "Boşaltım sistemi",
+    "question": "Diyabet hastasının idrarında glikoz görülmesinin nedeni nedir?",
+    "options": [
+      "Glomerulusun glikozu süzmemesi",
+      "Proksimal tüpteki taşıyıcı kapasitesinin aşılması",
+      "ADH salgısının aşırı artması",
+      "İdrar kesesinin glikoz üretmesi"
+    ],
+    "answer": 1,
+    "explanation": "Kan şekeri eşiği aşıldığında süzülen glikozun tamamı geri emilemez ve idrara çıkar."
+  },
+  {
+    "id": "ayt-sys-39",
+    "exam": "AYT",
+    "topic": "Boşaltım sistemi",
+    "question": "Karaciğerde amonyağın üreye dönüştürülmesi hangi avantajı sağlar?",
+    "options": [
+      "Su tüketimini sonsuza kadar sıfırlar",
+      "Daha az toksik bir azotlu atık oluşturur",
+      "İdrar pH'ını 12 yapar",
+      "Protein sentezini durdurur"
+    ],
+    "answer": 1,
+    "explanation": "Üre, amonyağa göre çok daha az zehirlidir ve karada su tasarrufuyla atılabilir."
+  },
+  {
+    "id": "ayt-sys-40",
+    "exam": "AYT",
+    "topic": "Boşaltım sistemi",
+    "question": "Böbreklerden salgılanan eritropoietin hormonunun görevi nedir?",
+    "options": [
+      "Kan basıncını düşürmek",
+      "Kırmızı kemik iliğinde alyuvar yapımını uyarmak",
+      "İdrarı koyulaştırmak",
+      "Kalsiyum emilimini engellemek"
+    ],
+    "answer": 1,
+    "explanation": "Eritropoietin hipoksiye yanıt olarak alyuvar üretimini tetikler."
+  },
+  {
+    "id": "ayt-sys-41",
+    "exam": "AYT",
+    "topic": "Üreme sistemi",
+    "question": "Erkekte testosteron hormonunu üreten hücreler hangisidir?",
+    "options": [
+      "Sertoli hücreleri",
+      "Leydig hücreleri",
+      "Oogoniumlar",
+      "Folikül hücreleri"
+    ],
+    "answer": 1,
+    "explanation": "Seminifer tüpler arasındaki Leydig hücreleri LH uyarısıyla testosteron sentezler."
+  },
+  {
+    "id": "ayt-sys-42",
+    "exam": "AYT",
+    "topic": "Üreme sistemi",
+    "question": "Sertoli hücrelerinin erkek üreme sistemindeki temel işlevi nedir?",
+    "options": [
+      "Testosteron salgılamak",
+      "Gelişen spermleri beslemek ve desteklemek",
+      "Prostat sıvısı üretmek",
+      "Döllenmeyi gerçekleştirmek"
+    ],
+    "answer": 1,
+    "explanation": "Sertoli hücreleri spermatogenezi destekler ve kan-testis bariyerine katkıda bulunur."
+  },
+  {
+    "id": "ayt-sys-43",
+    "exam": "AYT",
+    "topic": "Üreme sistemi",
+    "question": "Menstrual döngüde ovulasyonu (yumurtlamayı) tetikleyen hormon ani artışı hangisidir?",
+    "options": [
+      "FSH",
+      "LH",
+      "Prolaktin",
+      "Oksitosin"
+    ],
+    "answer": 1,
+    "explanation": "Östrojen pikinin ardından yükselen LH, olgun folikülden ikincil oositin atılmasını sağlar."
+  },
+  {
+    "id": "ayt-sys-44",
+    "exam": "AYT",
+    "topic": "Üreme sistemi",
+    "question": "Döllenme dişi üreme sisteminde genellikle nerede gerçekleşir?",
+    "options": [
+      "Rahim (uterus) duvarında",
+      "Fallop tüpünde (yumurta kanalı)",
+      "Yumurtalık (ovaryum) merkezinde",
+      "Servikste"
+    ],
+    "answer": 1,
+    "explanation": "Sperm ve ikincil oosit genellikle fallop tüpünün ampulla bölgesinde birleşir."
+  },
+  {
+    "id": "ayt-sys-45",
+    "exam": "AYT",
+    "topic": "Üreme sistemi",
+    "question": "Ovulasyon sonrası oluşan korpus luteum hangi hormonları salgılar?",
+    "options": [
+      "Yalnız FSH ve LH",
+      "Progesteron ve östrojen",
+      "Yalnız testosteron",
+      "ADH ve aldosteron"
+    ],
+    "answer": 1,
+    "explanation": "Korpus luteum yüksek progesteron ve bir miktar östrojenle endometriumu gebeliğe hazırlar."
+  },
+  {
+    "id": "ayt-sys-46",
+    "exam": "AYT",
+    "topic": "Üreme sistemi",
+    "question": "Gebeliğin ilk aylarında korpus luteumun bozulmasını engelleyen hormon hangisidir?",
+    "options": [
+      "hCG",
+      "Melatonin",
+      "Kalsitonin",
+      "Glukagon"
+    ],
+    "answer": 0,
+    "explanation": "Embriyoya ait dokulardan salgılanan hCG, korpus luteumu koruyarak progesteron üretimini sürdürür."
+  },
+  {
+    "id": "ayt-sys-47",
+    "exam": "AYT",
+    "topic": "Üreme sistemi",
+    "question": "İnsanda oogenez sürecinde ikincil oositin mayoz II'yi tamamlaması ne zaman gerçekleşir?",
+    "options": [
+      "Doğumdan önce",
+      "Ergenliğin ilk gününde",
+      "Döllenme gerçekleştiğinde",
+      "Menopozda"
+    ],
+    "answer": 2,
+    "explanation": "İkincil oosit metafaz II'de bekler; spermle döllenme gerçekleştiğinde mayoz II tamamlanır."
+  },
+  {
+    "id": "ayt-sys-48",
+    "exam": "AYT",
+    "topic": "Üreme sistemi",
+    "question": "Doğum sırasında rahim kasılmalarını ve süt salınımını uyaran hormon hangisidir?",
+    "options": [
+      "Oksitosin",
+      "Östrojen",
+      "Progesteron",
+      "Tiroid hormonu"
+    ],
+    "answer": 0,
+    "explanation": "Arka hipofizden salınan oksitosin pozitif geri bildirimle uterus kasılmalarını artırır."
+  },
+  {
+    "id": "ayt-sys-49",
+    "exam": "AYT",
+    "topic": "Üreme sistemi",
+    "question": "Erkekte seminal vezikül ve prostat bezlerinin ortak katkısı nedir?",
+    "options": [
+      "Mayoz bölünme başlatmak",
+      "Spermlerin hareketliliği ve canlılığı için seminal sıvı üretmek",
+      "Yumurta hücresini olgunlaştırmak",
+      "Kan şekerini düzenlemek"
+    ],
+    "answer": 1,
+    "explanation": "Eklenti bezleri spermlere enerji kaynağı, tamponlama ve akışkanlık sağlar."
+  },
+  {
+    "id": "ayt-sys-50",
+    "exam": "AYT",
+    "topic": "Üreme sistemi",
+    "question": "Plasentanın madde alışverişi ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Anne ve fetüs kanı doğrudan karışır",
+      "Gaz ve besin değişimi olur; bazı antikorlar geçiş yapabilir",
+      "Anne kanındaki tüm virüsler plasentadan geçemez",
+      "Fetüsün boşaltım atıkları annede birikmez"
+    ],
+    "answer": 1,
+    "explanation": "Anne ve fetüs kanı doğrudan karışmaz; difüzyon/aktif taşımayla alışveriş olur ve antikorlar geçebilir."
   }
 ]
