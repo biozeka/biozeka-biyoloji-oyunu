@@ -16,74 +16,63 @@ button,input,select{font:inherit}button{cursor:pointer;color:inherit;border:0}.a
 <body>
 <main class="app">
 <header class="top"><div class="logo">BIO<span>ZEKA</span></div><div class="top-right"><span class="chip">🏆 <b id="topPoints">0</b></span><span class="chip" id="leagueChip">BRONZ</span></div></header>
-
 <section id="home">
- <div class="hero"><div class="eyebrow">BİLGİNİ GÖSTER • RAKİBİNİ YEN</div><h1>BİYOLOJİ<br>KAPIŞMASI</h1><p>TYT ve AYT biyolojide rakiplerini geç, puanını topla, liginde yüksel.</p><div class="hero-art">🧬</div></div>
- <div class="section-title">OYUNCU KARTIN</div>
- <div class="profile"><div class="avatar" id="avatarBox">🧑‍🔬</div><div class="profile-info"><b id="playerLabel">Biyoloji Savaşçısı</b><small id="profileMeta">Bronz Lig · Seviye 1</small></div><button class="small-btn" onclick="document.getElementById('avatarFile').click()">FOTOĞRAF<br>YÜKLE</button><input id="avatarFile" type="file" accept="image/*" hidden onchange="loadAvatar(event)"></div>
- <div class="section-title">KAPIŞMA MODLARI</div>
- <div class="modes">
-  <button class="mode" onclick="startGame('BOT','TYT')"><div class="icon">🤖</div><strong>BOTLARA KARŞI</strong><small>Hemen maça gir, puan kazan</small></button>
-  <button class="mode" onclick="openScreen('room')"><div class="icon">📱⚔️</div><strong>AYNI ODA</strong><small>Oda koduyla arkadaşınla yarış</small></button>
-  <button class="mode" onclick="openScreen('online')"><div class="icon">🌐</div><strong>ONLINE KAPIŞMA</strong><small>Rastgele gerçek rakip sistemi</small></button>
-  <button class="mode" onclick="openScreen('league')"><div class="icon">🏆</div><strong>LİGLER & SIRALAMA</strong><small>Puanını ve gelişimini gör</small></button>
- </div>
- <div class="section-title">SORU BANKASI</div>
- <div class="panel">
-  <div class="row"><b>📚 TYT + AYT Biyoloji</b><span class="tag">AKTİF</span></div>
-  <button class="secondary" onclick="startGame('ANTRENMAN','TYT')">TYT antrenmanı başlat</button>
-  <button class="secondary" onclick="startGame('ANTRENMAN','AYT')">AYT antrenmanı başlat</button>
- </div>
+<div class="hero"><div class="eyebrow">BİLGİNİ GÖSTER • RAKİBİNİ YEN</div><h1>BİYOLOJİ<br>KAPIŞMASI</h1><p>TYT ve AYT biyolojide rakiplerini geç, puanını topla, liginde yüksel.</p><div class="hero-art">🧬</div></div>
+<div class="section-title">OYUNCU KARTIN</div>
+<div class="profile"><div class="avatar" id="avatarBox">🧑‍🔬</div><div class="profile-info"><b id="playerLabel">Biyoloji Savaşçısı</b><small id="profileMeta">Bronz Lig · Seviye 1</small></div><button class="small-btn" onclick="document.getElementById('avatarFile').click()">FOTOĞRAF<br>YÜKLE</button><input id="avatarFile" type="file" accept="image/*" hidden onchange="loadAvatar(event)"></div>
+<div class="section-title">KAPIŞMA MODLARI</div>
+<div class="modes">
+<button class="mode" onclick="startGame('BOT','TYT')"><div class="icon">🤖</div><strong>BOTLARA KARŞI</strong><small>Hemen maça gir, puan kazan</small></button>
+<button class="mode" onclick="openScreen('room')"><div class="icon">📱⚔️</div><strong>AYNI ODA</strong><small>Oda koduyla arkadaşınla yarış</small></button>
+<button class="mode" onclick="openScreen('online')"><div class="icon">🌐</div><strong>ONLINE KAPIŞMA</strong><small>Rastgele gerçek rakip sistemi</small></button>
+<button class="mode" onclick="openScreen('league')"><div class="icon">🏆</div><strong>LİGLER & SIRALAMA</strong><small>Puanını ve gelişimini gör</small></button>
+</div>
+<div class="section-title">SORU BANKASI</div>
+<div class="panel">
+<div class="row"><b>📚 TYT + AYT Biyoloji</b><span class="tag" id="bankStatusTag">AKTİF</span></div>
+<button class="secondary" onclick="startGame('ANTRENMAN','TYT')">TYT antrenmanı başlat</button>
+<button class="secondary" onclick="startGame('ANTRENMAN','AYT')">AYT antrenmanı başlat</button>
+</div>
 </section>
-
 <section id="room" class="panel hidden">
-  <button class="back" onclick="leaveRoomAndHome()">← Ana sayfa</button>
-  <span class="tag">ARKADAŞINLA KAPIŞ</span>
-  <h2>Aynı oda</h2>
-  <p class="muted">İki farklı telefonda aynı 6 haneli kodla bağlanıp eşzamanlı yarışabilirsiniz.</p>
-
-  <div id="roomLobby">
-    <div class="row" style="margin:10px 0 6px">
-      <label class="muted" for="roomExam">Sınav seç:</label>
-      <select id="roomExam" class="field" style="width:auto;margin:0;padding:8px 12px">
-        <option value="TYT">TYT Biyoloji (6 soru)</option>
-        <option value="AYT">AYT Biyoloji (13 soru)</option>
-      </select>
-    </div>
-    <button class="primary" onclick="createRealRoom()">＋ ODA OLUŞTUR</button>
-    <input class="field" id="roomCode" maxlength="6" inputmode="numeric" placeholder="6 haneli oda kodunu gir">
-    <button class="secondary" onclick="joinRealRoom()">ODAYA KATIL</button>
-  </div>
-
-  <div id="roomWaiting" class="hidden" style="margin-top:12px">
-    <div class="notice" style="text-align:center">
-      Oda Kodun<br>
-      <b id="activeRoomCode" style="font-size:32px;letter-spacing:5px;color:#fff">------</b>
-    </div>
-    <p class="muted" id="roomStatusText" style="text-align:center;margin:12px 0">Rakibin odaya katılması bekleniyor...</p>
-    <button id="startRoomMatchBtn" class="primary hidden" onclick="startRoomMatch()">MAÇI BAŞLAT →</button>
-    <button class="secondary" onclick="leaveRoomAndHome()">ODADAN ÇIK</button>
-  </div>
+<button class="back" onclick="leaveRoomAndHome()">← Ana sayfa</button>
+<span class="tag">ARKADAŞINLA KAPIŞ</span>
+<h2>Aynı oda</h2>
+<p class="muted">İki farklı telefonda aynı 6 haneli kodla bağlanıp eşzamanlı yarışabilirsiniz.</p>
+<div id="roomLobby">
+<div class="row" style="margin:10px 0 6px">
+<label class="muted" for="roomExam">Sınav seç:</label>
+<select id="roomExam" class="field" style="width:auto;margin:0;padding:8px 12px">
+<option value="TYT">TYT Biyoloji</option>
+<option value="AYT">AYT Biyoloji</option>
+</select>
+</div>
+<button class="primary" onclick="createRealRoom()">＋ ODA OLUŞTUR</button>
+<input class="field" id="roomCode" maxlength="6" inputmode="numeric" placeholder="6 haneli oda kodunu gir">
+<button class="secondary" onclick="joinRealRoom()">ODAYA KATIL</button>
+</div>
+<div id="roomWaiting" class="hidden" style="margin-top:12px">
+<div class="notice" style="text-align:center">Oda Kodun<br><b id="activeRoomCode" style="font-size:32px;letter-spacing:5px;color:#fff">------</b></div>
+<p class="muted" id="roomStatusText" style="text-align:center;margin:12px 0">Rakibin odaya katılması bekleniyor...</p>
+<button id="startRoomMatchBtn" class="primary hidden" onclick="startRoomMatch()">MAÇI BAŞLAT →</button>
+<button class="secondary" onclick="leaveRoomAndHome()">ODADAN ÇIK</button>
+</div>
 </section>
-
 <section id="online" class="panel hidden"><button class="back" onclick="goHome()">← Ana sayfa</button><span class="tag">ÇEVRİM İÇİ EŞLEŞME</span><h2>Rakip bul</h2><p class="muted">Rastgele oyuncu eşleştirme için hesap sistemi, veritabanı ve gerçek zamanlı sunucu gereklidir.</p><div class="notice">Şu anda gerçek oyuncu havuzu bağlı değil. Sahte rakip göstererek online oynanıyormuş izlenimi vermiyoruz.</div><button class="primary" onclick="alert('Online eşleştirme servisi henüz kurulmadı.')">RAKİP ARA</button></section>
-
 <section id="league" class="panel hidden"><button class="back" onclick="goHome()">← Ana sayfa</button><span class="tag">OYUNCU İLERLEMESİ</span><h2>🏆 Lig durumun</h2><div class="stat-grid"><div class="stat"><b id="leaguePoints">0</b><small>TOPLAM PUAN</small></div><div class="stat"><b id="gamesPlayed">0</b><small>MAÇ</small></div><div class="stat"><b id="correctTotal">0</b><small>DOĞRU</small></div></div><div id="leagueRows" style="margin-top:12px"></div></section>
-
 <section id="game" class="panel hidden">
-  <div class="question-head"><button class="back" onclick="goHome()">✕ Çık</button><span class="tag" id="gameMode">BOT KAPIŞMASI</span><b id="questionNo">1/6</b></div>
-  <div class="progress"><div id="progressBar"></div></div>
-  <div id="mpBar" class="row hidden" style="margin:-6px 0 12px;gap:8px">
-    <span class="chip" style="flex:1;text-align:center">Sen: <b id="myScoreLabel">0</b></span>
-    <span class="chip" style="flex:1;text-align:center;color:var(--cyan)">Rakip: <b id="oppScoreLabel">0</b></span>
-  </div>
-  <div class="row"><span class="muted" id="examLabel">TYT BİYOLOJİ</span><span class="chip" id="botName">🤖 Hücre Ustası</span></div>
-  <div class="qtext" id="questionText"></div>
-  <div class="answers" id="answerList"></div>
-  <div id="explanation"></div>
-  <button id="nextBtn" class="primary hidden" onclick="nextQuestion()">SONRAKİ SORU →</button>
+<div class="question-head"><button class="back" onclick="goHome()">✕ Çık</button><span class="tag" id="gameMode">BOT KAPIŞMASI</span><b id="questionNo">1/6</b></div>
+<div class="progress"><div id="progressBar"></div></div>
+<div id="mpBar" class="row hidden" style="margin:-6px 0 12px;gap:8px">
+<span class="chip" style="flex:1;text-align:center">Sen: <b id="myScoreLabel">0</b></span>
+<span class="chip" style="flex:1;text-align:center;color:var(--cyan)">Rakip: <b id="oppScoreLabel">0</b></span>
+</div>
+<div class="row"><span class="muted" id="examLabel">TYT BİYOLOJİ</span><span class="chip" id="botName">🤖 Hücre Ustası</span></div>
+<div class="qtext" id="questionText"></div>
+<div class="answers" id="answerList"></div>
+<div id="explanation"></div>
+<button id="nextBtn" class="primary hidden" onclick="nextQuestion()">SONRAKİ SORU →</button>
 </section>
-
 <section id="finish" class="panel hidden"><div class="result"><div class="medal">🏆</div><h2>Kapışma tamamlandı!</h2><div class="score" id="earnedScore">+0</div><p class="muted" id="finishMessage"></p><button class="primary" onclick="startGame('BOT',lastExam)">TEKRAR KAPIŞ</button><button class="secondary" onclick="goHome()">ANA SAYFAYA DÖN</button></div></section>
 <div class="footer">BİOZEKA • BİYOLOJİ KAPIŞMASI · Mobil prototip</div>
 </main>
@@ -97,6 +86,9 @@ function openScreen(id){["home","room","online","league","game","finish"].forEac
 function goHome(){openScreen("home");refresh()}
 function loadAvatar(e){const f=e.target.files&&e.target.files[0];if(!f)return;if(!f.type.startsWith("image/")){alert("Lütfen bir görsel dosyası seç.");return}const reader=new FileReader();reader.onload=()=>{document.getElementById("avatarBox").innerHTML='<img alt="Oyuncu avatarı" src="'+reader.result+'">';document.getElementById("playerLabel").textContent="Özel Avatar";try{localStorage.setItem("bz_avatar",reader.result)}catch(err){}};reader.readAsDataURL(f)}
 (function restoreAvatar(){const a=localStorage.getItem("bz_avatar");if(a)document.getElementById("avatarBox").innerHTML='<img alt="Oyuncu avatarı" src="'+a+'">';refresh()})();
+function normalizeBank(raw){const list=Array.isArray(raw)?raw:(raw&&Array.isArray(raw.questions)?raw.questions:[]);return list.map((q,i)=>({id:q.id||("q-"+i),exam:String(q.exam||"TYT").toUpperCase(),topic:q.topic||"Biyoloji",question:q.question||"",options:Array.isArray(q.options)?q.options:[],answer:Number.isInteger(q.answer)?q.answer:0,explanation:q.explanation||""})).filter(q=>q.question&&q.options.length>=2)}
+async function loadExternalBank(){try{const res=await fetch("./biozeka_500_soru_bankasi.json?v="+Date.now(),{cache:"no-store"});if(!res.ok)return;const data=await res.json();const list=normalizeBank(data);if(list.length){questions=list;const tag=document.getElementById("bankStatusTag");if(tag)tag.textContent=list.length+" SORU"}}catch(_){}}
+loadExternalBank();
 function startGame(mode,exam){lastMode=mode;lastExam=exam;let pool=questions.filter(q=>q.exam===exam);if(!pool.length){alert(exam+" için yüklü soru bulunamadı.");return}const count=Math.min(exam==="AYT"?13:6,pool.length);pool=pool.sort(()=>Math.random()-.5).slice(0,count);round=pool;qIndex=0;right=0;locked=false;document.getElementById("mpBar").classList.add("hidden");document.getElementById("gameMode").textContent=mode==="BOT"?"BOT KAPIŞMASI":"ANTRENMAN";document.getElementById("examLabel").textContent=exam+" BİYOLOJİ · "+(mode==="BOT"?"🤖 Hücre Ustası":"SERBEST ANTRENMAN");document.getElementById("botName").textContent=mode==="BOT"?"🤖 Hücre Ustası":"🎯 Pratik";openScreen("game");renderQuestion()}
 function renderQuestion(){locked=false;const q=round[qIndex];document.getElementById("questionNo").textContent=(qIndex+1)+"/"+round.length;document.getElementById("progressBar").style.width=(qIndex/round.length*100)+"%";document.getElementById("questionText").textContent=q.question;document.getElementById("explanation").innerHTML="";document.getElementById("nextBtn").classList.add("hidden");const box=document.getElementById("answerList");box.innerHTML="";q.options.forEach((opt,i)=>{const b=document.createElement("button");b.className="answer";b.textContent=String.fromCharCode(65+i)+") "+opt;b.onclick=()=>chooseAnswer(i,b);box.appendChild(b)})}
 function chooseAnswer(n,button){if(locked)return;locked=true;const q=round[qIndex],buttons=[...document.querySelectorAll(".answer")],ok=n===q.answer;if(ok)right++;buttons.forEach((b,i)=>{b.disabled=true;if(i===q.answer)b.classList.add("correct")});if(!ok)button.classList.add("wrong");const feedback=document.getElementById("explanation");feedback.innerHTML='<div class="feedback '+(ok?"good":"bad")+'">'+(ok?"✓ HARİKA! DOĞRU CEVAP":"✕ YANLIŞ CEVAP · DOĞRUSU: "+String.fromCharCode(65+q.answer))+'<br>'+escapeHTML(q.explanation)+'</div>';document.getElementById("nextBtn").classList.remove("hidden");document.getElementById("nextBtn").textContent=qIndex===round.length-1?"SONUÇLARI GÖR →":"SONRAKİ SORU →"}
@@ -107,245 +99,119 @@ function renderLeague(){document.getElementById("leaguePoints").textContent=poin
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-app.js";
 import { getDatabase, ref, set, get, update, onValue, off, child } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-database.js";
-
 const firebaseConfig = {
-  apiKey: "AIzaSyDcycPIJ2LIXupMqRC1q6Igpq6WT1ZhYCI",
-  authDomain: "biozeka-kapismasi.firebaseapp.com",
-  databaseURL: "https://biozeka-kapismasi-default-rtdb.europe-west1.firebasedatabase.app",
-  projectId: "biozeka-kapismasi",
-  storageBucket: "biozeka-kapismasi.firebasestorage.app",
-  messagingSenderId: "633396104285",
-  appId: "1:633396104285:web:25df57daae64f05011d1b4",
-  measurementId: "G-C6GRDVVV1E"
+apiKey: "AIzaSyDcycPIJ2LIXupMqRC1q6Igpq6WT1ZhYCI",
+authDomain: "biozeka-kapismasi.firebaseapp.com",
+databaseURL: "https://biozeka-kapismasi-default-rtdb.europe-west1.firebasedatabase.app",
+projectId: "biozeka-kapismasi",
+storageBucket: "biozeka-kapismasi.firebasestorage.app",
+messagingSenderId: "633396104285",
+appId: "1:633396104285:web:25df57daae64f05011d1b4",
+measurementId: "G-C6GRDVVV1E"
 };
-
 const app = initializeApp(firebaseConfig);
 const db = getDatabase(app);
-
 const myId = localStorage.getItem("bz_uid") || ("p_" + Math.random().toString(36).slice(2, 10));
 localStorage.setItem("bz_uid", myId);
-
-let roomCodeActive = null;
-let isHost = false;
-let roomRefActive = null;
-let mpActive = false;
-let mpFinished = false;
-
-function genCode() {
-  return String(Math.floor(100000 + Math.random() * 900000));
-}
-
-function getOpponent(players) {
-  if (!players) return null;
-  const entry = Object.entries(players).find(([id]) => id !== myId);
-  return entry ? { id: entry[0], ...entry[1] } : null;
-}
-
+let roomCodeActive = null, isHost = false, roomRefActive = null, mpActive = false, mpFinished = false;
+function genCode() { return String(Math.floor(100000 + Math.random() * 900000)); }
+function getOpponent(players) { if (!players) return null; const entry = Object.entries(players).find(([id]) => id !== myId); return entry ? { id: entry[0], ...entry[1] } : null; }
 window.createRealRoom = async function () {
-  try {
-    const exam = document.getElementById("roomExam")?.value || "TYT";
-    const pool = questions.filter(q => q.exam === exam);
-    if (!pool.length) { alert(exam + " için soru bulunamadı."); return; }
-
-    const count = Math.min(exam === "AYT" ? 13 : 6, pool.length);
-    const selectedIds = pool.sort(() => Math.random() - 0.5).slice(0, count).map(q => q.id);
-
-    let code = genCode();
-    let check = await get(child(ref(db), "rooms/" + code));
-    while (check.exists()) {
-      code = genCode();
-      check = await get(child(ref(db), "rooms/" + code));
-    }
-
-    roomCodeActive = code;
-    isHost = true;
-    mpActive = true;
-    mpFinished = false;
-    roomRefActive = ref(db, "rooms/" + code);
-
-    await set(roomRefActive, {
-      createdAt: Date.now(),
-      status: "waiting",
-      exam,
-      hostId: myId,
-      questionIds: selectedIds,
-      players: {
-        [myId]: { role: "host", score: 0, right: 0, done: false }
-      }
-    });
-
-    showWaitingRoom(code, true);
-    listenRoom();
-  } catch (err) {
-    alert("Oda oluşturulamadı:\n" + err.message);
-  }
+try {
+const exam = document.getElementById("roomExam")?.value || "TYT";
+const pool = questions.filter(q => q.exam === exam);
+if (!pool.length) { alert(exam + " için soru bulunamadı."); return; }
+const count = Math.min(exam === "AYT" ? 13 : 6, pool.length);
+const selectedIds = pool.sort(() => Math.random() - 0.5).slice(0, count).map(q => q.id);
+let code = genCode(), check = await get(child(ref(db), "rooms/" + code));
+while (check.exists()) { code = genCode(); check = await get(child(ref(db), "rooms/" + code)); }
+roomCodeActive = code; isHost = true; mpActive = true; mpFinished = false; roomRefActive = ref(db, "rooms/" + code);
+await set(roomRefActive, { createdAt: Date.now(), status: "waiting", exam, hostId: myId, questionIds: selectedIds, players: { [myId]: { role: "host", score: 0, right: 0, done: false } } });
+showWaitingRoom(code, true); listenRoom();
+} catch (err) { alert("Oda oluşturulamadı:\n" + err.message); }
 };
-
 window.joinRealRoom = async function () {
-  const code = document.getElementById("roomCode").value.trim();
-  if (!/^\d{6}$/.test(code)) { alert("Lütfen 6 haneli oda kodunu gir."); return; }
-
-  try {
-    const snap = await get(child(ref(db), "rooms/" + code));
-    if (!snap.exists()) { alert("Bu kodda bir oda bulunamadı."); return; }
-    const data = snap.val();
-    const playerCount = data.players ? Object.keys(data.players).length : 0;
-    if (playerCount >= 2 && !(data.players && data.players[myId])) {
-      alert("Bu oda dolu (en fazla 2 oyuncu).");
-      return;
-    }
-
-    roomCodeActive = code;
-    isHost = data.hostId === myId;
-    mpActive = true;
-    mpFinished = false;
-    roomRefActive = ref(db, "rooms/" + code);
-
-    await update(ref(db, "rooms/" + code + "/players/" + myId), {
-      role: isHost ? "host" : "guest",
-      score: 0,
-      right: 0,
-      done: false
-    });
-
-    showWaitingRoom(code, isHost);
-    listenRoom();
-  } catch (err) {
-    alert("Odaya katılınamadı:\n" + err.message);
-  }
+const code = document.getElementById("roomCode").value.trim();
+if (!/^\d{6}$/.test(code)) { alert("Lütfen 6 haneli oda kodunu gir."); return; }
+try {
+const snap = await get(child(ref(db), "rooms/" + code));
+if (!snap.exists()) { alert("Bu kodda bir oda bulunamadı."); return; }
+const data = snap.val();
+const playerCount = data.players ? Object.keys(data.players).length : 0;
+if (playerCount >= 2 && !(data.players && data.players[myId])) { alert("Bu oda dolu (en fazla 2 oyuncu)."); return; }
+roomCodeActive = code; isHost = data.hostId === myId; mpActive = true; mpFinished = false; roomRefActive = ref(db, "rooms/" + code);
+await update(ref(db, "rooms/" + code + "/players/" + myId), { role: isHost ? "host" : "guest", score: 0, right: 0, done: false });
+showWaitingRoom(code, isHost); listenRoom();
+} catch (err) { alert("Odaya katılınamadı:\n" + err.message); }
 };
-
 function showWaitingRoom(code, hostFlag) {
-  document.getElementById("roomLobby").classList.add("hidden");
-  document.getElementById("roomWaiting").classList.remove("hidden");
-  document.getElementById("activeRoomCode").textContent = code;
-  const startBtn = document.getElementById("startRoomMatchBtn");
-  startBtn.classList.toggle("hidden", !hostFlag);
-  startBtn.disabled = true;
-  document.getElementById("roomStatusText").textContent = hostFlag
-    ? "Rakibin odaya katılması bekleniyor..."
-    : "Odaya bağlandın! Oda sahibinin maçı başlatması bekleniyor...";
+document.getElementById("roomLobby").classList.add("hidden");
+document.getElementById("roomWaiting").classList.remove("hidden");
+document.getElementById("activeRoomCode").textContent = code;
+const startBtn = document.getElementById("startRoomMatchBtn");
+startBtn.classList.toggle("hidden", !hostFlag); startBtn.disabled = true;
+document.getElementById("roomStatusText").textContent = hostFlag ? "Rakibin odaya katılması bekleniyor..." : "Odaya bağlandın! Oda sahibinin maçı başlatması bekleniyor...";
 }
-
 function listenRoom() {
-  if (!roomRefActive) return;
-  onValue(roomRefActive, (snap) => {
-    if (!snap.exists()) return;
-    const data = snap.val();
-    const players = data.players || {};
-    const me = players[myId] || { score: 0, right: 0, done: false };
-    const opp = getOpponent(players);
-
-    if (data.status === "waiting") {
-      if (opp) {
-        document.getElementById("roomStatusText").textContent = isHost
-          ? "✓ Rakip bağlandı! Maçı başlatabilirsin."
-          : "✓ Oda sahibine bağlandın! Maçın başlaması bekleniyor...";
-        if (isHost) document.getElementById("startRoomMatchBtn").disabled = false;
-      }
-    }
-
-    if (data.status === "playing") {
-      const gameHidden = document.getElementById("game").classList.contains("hidden");
-      if (gameHidden && !mpFinished) {
-        startSyncedMatch(data);
-      }
-      document.getElementById("mpBar").classList.remove("hidden");
-      document.getElementById("myScoreLabel").textContent = me.score || 0;
-      document.getElementById("oppScoreLabel").textContent = opp ? (opp.score || 0) : 0;
-    }
-
-    if (mpFinished && opp) {
-      updateFinishComparison(me, opp);
-    }
-  });
+if (!roomRefActive) return;
+onValue(roomRefActive, (snap) => {
+if (!snap.exists()) return;
+const data = snap.val(), players = data.players || {}, me = players[myId] || { score: 0, right: 0, done: false }, opp = getOpponent(players);
+if (data.status === "waiting" && opp) {
+document.getElementById("roomStatusText").textContent = isHost ? "✓ Rakip bağlandı! Maçı başlatabilirsin." : "✓ Oda sahibine bağlandın! Maçın başlaması bekleniyor...";
+if (isHost) document.getElementById("startRoomMatchBtn").disabled = false;
 }
-
-window.startRoomMatch = async function () {
-  if (!isHost || !roomRefActive) return;
-  await update(roomRefActive, { status: "playing" });
-};
-
+if (data.status === "playing") {
+if (document.getElementById("game").classList.contains("hidden") && !mpFinished) startSyncedMatch(data);
+document.getElementById("mpBar").classList.remove("hidden");
+document.getElementById("myScoreLabel").textContent = me.score || 0;
+document.getElementById("oppScoreLabel").textContent = opp ? (opp.score || 0) : 0;
+}
+if (mpFinished && opp) updateFinishComparison(me, opp);
+});
+}
+window.startRoomMatch = async function () { if (!isHost || !roomRefActive) return; await update(roomRefActive, { status: "playing" }); };
 function startSyncedMatch(data) {
-  lastMode = "ROOM";
-  lastExam = data.exam || "TYT";
-  const byId = Object.fromEntries(questions.map(q => [q.id, q]));
-  round = (data.questionIds || []).map(id => byId[id]).filter(Boolean);
-  if (!round.length) {
-    alert("Soru listesi eşleşmedi.");
-    return;
-  }
-  qIndex = 0;
-  right = 0;
-  locked = false;
-
-  document.getElementById("gameMode").textContent = "AYNI ODA (" + roomCodeActive + ")";
-  document.getElementById("examLabel").textContent = lastExam + " BİYOLOJİ · CANLI KAPIŞMA";
-  document.getElementById("botName").textContent = "⚔️ Rakip";
-  document.getElementById("mpBar").classList.remove("hidden");
-  openScreen("game");
-  renderQuestion();
+lastMode = "ROOM"; lastExam = data.exam || "TYT";
+const byId = Object.fromEntries(questions.map(q => [q.id, q]));
+round = (data.questionIds || []).map(id => byId[id]).filter(Boolean);
+if (!round.length) { alert("Soru listesi eşleşmedi."); return; }
+qIndex = 0; right = 0; locked = false;
+document.getElementById("gameMode").textContent = "AYNI ODA (" + roomCodeActive + ")";
+document.getElementById("examLabel").textContent = lastExam + " BİYOLOJİ · CANLI KAPIŞMA";
+document.getElementById("botName").textContent = "⚔️ Rakip";
+document.getElementById("mpBar").classList.remove("hidden");
+openScreen("game"); renderQuestion();
 }
-
 const origChooseAnswer = window.chooseAnswer;
 window.chooseAnswer = function (n, button) {
-  const wasLocked = locked;
-  origChooseAnswer(n, button);
-  if (!wasLocked && mpActive && roomCodeActive) {
-    const newScore = right * 100;
-    update(ref(db, "rooms/" + roomCodeActive + "/players/" + myId), {
-      score: newScore,
-      right: right
-    });
-  }
+const wasLocked = locked; origChooseAnswer(n, button);
+if (!wasLocked && mpActive && roomCodeActive) update(ref(db, "rooms/" + roomCodeActive + "/players/" + myId), { score: right * 100, right });
 };
-
 const origNextQuestion = window.nextQuestion;
 window.nextQuestion = function () {
-  if (mpActive && qIndex === round.length - 1) {
-    mpFinished = true;
-    const finalScore = right * 100;
-    update(ref(db, "rooms/" + roomCodeActive + "/players/" + myId), {
-      score: finalScore,
-      right: right,
-      done: true
-    });
-  }
-  origNextQuestion();
-};
-
-function updateFinishComparison(me, opp) {
-  if (document.getElementById("finish").classList.contains("hidden")) return;
-  const myS = me.score || 0;
-  const opS = opp.score || 0;
-  if (!opp.done) {
-    document.getElementById("finishMessage").textContent =
-      `Sen bitirdin (${myS} puan). Rakip henüz oynuyor (şu an ${opS} puan)...`;
-    return;
-  }
-  const resultText = myS > opS ? "🎉 KAZANDIN!" : myS < opS ? "Rakip kazandı." : "🤝 Berabere!";
-  document.getElementById("finishMessage").textContent =
-    `${resultText} Sen: ${myS} puan · Rakip: ${opS} puan. Toplam puanın: ${points}.`;
+if (mpActive && qIndex === round.length - 1) {
+mpFinished = true;
+update(ref(db, "rooms/" + roomCodeActive + "/players/" + myId), { score: right * 100, right, done: true });
 }
-
+origNextQuestion();
+};
+function updateFinishComparison(me, opp) {
+if (document.getElementById("finish").classList.contains("hidden")) return;
+const myS = me.score || 0, opS = opp.score || 0;
+if (!opp.done) { document.getElementById("finishMessage").textContent = `Sen bitirdin (${myS} puan). Rakip henüz oynuyor (şu an ${opS} puan)...`; return; }
+const resultText = myS > opS ? "🎉 KAZANDIN!" : myS < opS ? "Rakip kazandı." : "🤝 Berabere!";
+document.getElementById("finishMessage").textContent = `${resultText} Sen: ${myS} puan · Rakip: ${opS} puan. Toplam puanın: ${points}.`;
+}
 window.leaveRoomAndHome = function () {
-  if (roomRefActive) off(roomRefActive);
-  roomRefActive = null;
-  roomCodeActive = null;
-  isHost = false;
-  mpActive = false;
-  mpFinished = false;
-  document.getElementById("roomLobby").classList.remove("hidden");
-  document.getElementById("roomWaiting").classList.add("hidden");
-  document.getElementById("mpBar").classList.add("hidden");
-  goHome();
+if (roomRefActive) off(roomRefActive);
+roomRefActive = null; roomCodeActive = null; isHost = false; mpActive = false; mpFinished = false;
+document.getElementById("roomLobby").classList.remove("hidden"); document.getElementById("roomWaiting").classList.add("hidden"); document.getElementById("mpBar").classList.add("hidden"); goHome();
 };
 </script>
 <script>
 if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js").catch(() => {});
-  });
+window.addEventListener("load", () => { navigator.serviceWorker.register("./sw.js").catch(() => {}); });
 }
 </script>
 </body>
