@@ -28,7 +28,7 @@ button,input,select{font:inherit}button{cursor:pointer;color:inherit;border:0}.a
  </div>
  <div class="section-title">SORU BANKASI</div>
  <div class="panel">
-  <div class="row"><b>📚 TYT + AYT Biyoloji</b><span class="tag" id="questionCount">500 soru</span></div>
+  <div class="row"><b>📚 TYT + AYT Biyoloji</b><span class="tag">AKTİF</span></div>
   <button class="secondary" onclick="startGame('ANTRENMAN','TYT')">TYT antrenmanı başlat</button>
   <button class="secondary" onclick="startGame('ANTRENMAN','AYT')">AYT antrenmanı başlat</button>
  </div>
@@ -90,7 +90,7 @@ const sampleQuestions=[{"id":"tyt-001-1","exam":"TYT","topic":"Canlıların orta
 let questions=[...sampleQuestions],round=[],qIndex=0,right=0,locked=false,lastExam="TYT",lastMode="BOT";
 let points=Number(localStorage.getItem("bz_points")||0),played=Number(localStorage.getItem("bz_played")||0),correctTotal=Number(localStorage.getItem("bz_correct")||0);
 function league(p){return p>=10000?"EFSANE":p>=6000?"ELMAS":p>=3000?"PLATİN":p>=1500?"ALTIN":p>=500?"GÜMÜŞ":"BRONZ"}
-function refresh(){document.getElementById("topPoints").textContent=points;document.getElementById("leagueChip").textContent=league(points);document.getElementById("profileMeta").textContent=league(points)+" LİG · SEVİYE "+(Math.floor(points/500)+1);document.getElementById("questionCount").textContent=questions.length+" soru yüklü"}
+function refresh(){document.getElementById("topPoints").textContent=points;document.getElementById("leagueChip").textContent=league(points);document.getElementById("profileMeta").textContent=league(points)+" LİG · SEVİYE "+(Math.floor(points/500)+1)}
 function openScreen(id){["home","room","online","league","game","finish"].forEach(x=>document.getElementById(x).classList.add("hidden"));document.getElementById(id).classList.remove("hidden");if(id==="league")renderLeague()}
 function goHome(){openScreen("home");refresh()}
 function loadAvatar(e){const f=e.target.files&&e.target.files[0];if(!f)return;if(!f.type.startsWith("image/")){alert("Lütfen bir görsel dosyası seç.");return}const reader=new FileReader();reader.onload=()=>{document.getElementById("avatarBox").innerHTML='<img alt="Oyuncu avatarı" src="'+reader.result+'">';document.getElementById("playerLabel").textContent="Özel Avatar";try{localStorage.setItem("bz_avatar",reader.result)}catch(err){}};reader.readAsDataURL(f)}
