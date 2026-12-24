@@ -7697,5 +7697,1404 @@
     ],
     "answer": 1,
     "explanation": "Anne ve fetüs kanı doğrudan karışmaz; difüzyon/aktif taşımayla alışveriş olur ve antikorlar geçebilir."
+  },  {
+    "id": "tyt-ext-001",
+    "exam": "TYT",
+    "topic": "Canlıların ortak özellikleri",
+    "question": "Tek hücreli bir amipte gerçekleşen kontraktil koful faaliyeti öncelikle hangi ortak özellikle ilişkilidir?",
+    "options": [
+      "Eşeysiz üreme",
+      "Homeostazi",
+      "Fotosentez",
+      "Adaptasyon"
+    ],
+    "answer": 1,
+    "explanation": "Tatlı suda yaşayan tek hücreliler fazla suyu kontraktil koful ile atarak hücre içi ozmotik dengeyi (homeostaziyi) korur."
+  },
+  {
+    "id": "tyt-ext-002",
+    "exam": "TYT",
+    "topic": "Canlıların ortak özellikleri",
+    "question": "Aşağıdakilerden hangisi tüm canlılarda gerçekleşen metabolik olayların ortak bir sonucu değildir?",
+    "options": [
+      "ATP tüketimi veya üretimi",
+      "Enzim katalizörlüğünün kullanılması",
+      "Isı enerjisi açığa çıkması",
+      "Oksijenli solunumla CO2 üretimi"
+    ],
+    "answer": 3,
+    "explanation": "Oksijenli solunum tüm canlılarda ortak değildir; bazı canlılar fermantasyon veya oksijensiz solunum yapar."
+  },
+  {
+    "id": "tyt-ext-003",
+    "exam": "TYT",
+    "topic": "Canlıların ortak özellikleri",
+    "question": "Bir canlının bulunduğu ortama uyum sağlamasını kolaylaştıran kalıtsal özelliklere ne ad verilir?",
+    "options": [
+      "Modifikasyon",
+      "Adaptasyon",
+      "Rejenerasyon",
+      "Metamorfoz"
+    ],
+    "answer": 1,
+    "explanation": "Adaptasyon nesilden nesile aktarılabilen kalıtsal uyum özellikleridir."
+  },
+  {
+    "id": "tyt-ext-004",
+    "exam": "TYT",
+    "topic": "Canlıların ortak özellikleri",
+    "question": "Kertenkelenin kopan kuyruğunu yenilemesi hangi kavramla açıklanır?",
+    "options": [
+      "Büyüme",
+      "Rejenerasyon",
+      "Eşeyli üreme",
+      "Aktif taşıma"
+    ],
+    "answer": 1,
+    "explanation": "Hasar gören veya kopan dokuların/kısımların onarılması rejenerasyondur."
+  },
+  {
+    "id": "tyt-ext-005",
+    "exam": "TYT",
+    "topic": "Canlıların ortak özellikleri",
+    "question": "Bütün canlılarda ortak bulunan yönetici molekül çifti hangisidir?",
+    "options": [
+      "DNA ve selüloz",
+      "DNA ve RNA",
+      "RNA ve glikojen",
+      "Kitin ve DNA"
+    ],
+    "answer": 1,
+    "explanation": "Tüm hücresel canlılarda kalıtsal bilgi DNA'da bulunur ve protein sentezinde RNA görev alır."
+  },
+  {
+    "id": "tyt-ext-006",
+    "exam": "TYT",
+    "topic": "İnorganik bileşikler",
+    "question": "Suyun yüzey geriliminin yüksek olması aşağıdaki olaylardan hangisini doğrudan destekler?",
+    "options": [
+      "Bazı böceklerin su yüzeyinde yürüyebilmesi",
+      "Nişastanın hidroliz edilmesi",
+      "Proteinlerin denatüre olması",
+      "Kolesterolün sentezlenmesi"
+    ],
+    "answer": 0,
+    "explanation": "Su molekülleri arasındaki hidrojen bağları yüzey gerilimi oluşturur ve hafif canlıların su üzerinde durmasını sağlar."
+  },
+  {
+    "id": "tyt-ext-007",
+    "exam": "TYT",
+    "topic": "İnorganik bileşikler",
+    "question": "İnsanda tiroksin hormonunun yapısına katılan ve eksikliğinde guatra yol açan mineral hangisidir?",
+    "options": [
+      "Demir",
+      "İyot",
+      "Magnezyum",
+      "Klor"
+    ],
+    "answer": 1,
+    "explanation": "Tiroksin hormonunun sentezinde iyot minerali zorunludur."
+  },
+  {
+    "id": "tyt-ext-008",
+    "exam": "TYT",
+    "topic": "İnorganik bileşikler",
+    "question": "Klorofil molekülünün merkez atomu olarak görev yapan mineral hangisidir?",
+    "options": [
+      "Kalsiyum",
+      "Magnezyum",
+      "Sodyum",
+      "Fosfor"
+    ],
+    "answer": 1,
+    "explanation": "Klorofil pigmentinin yapısında magnezyum bulunur."
+  },
+  {
+    "id": "tyt-ext-009",
+    "exam": "TYT",
+    "topic": "İnorganik bileşikler",
+    "question": "Hemoglobinin oksijen bağlama kapasitesiyle doğrudan ilişkili mineral hangisidir?",
+    "options": [
+      "Demir",
+      "Potasyum",
+      "Çinko",
+      "Flor"
+    ],
+    "answer": 0,
+    "explanation": "Hemoglobindeki hem grubunda demir atomu yer alır."
+  },
+  {
+    "id": "tyt-ext-010",
+    "exam": "TYT",
+    "topic": "İnorganik bileşikler",
+    "question": "Sinir hücrelerinde impuls iletimi ve kas kasılmasında görev alan elektrolitler arasında hangisi yer alır?",
+    "options": [
+      "Sodyum ve potasyum",
+      "Selüloz ve kitin",
+      "Laktoz ve sükroz",
+      "Kreatin ve üre"
+    ],
+    "answer": 0,
+    "explanation": "Na+ ve K+ iyonları zar potansiyelinin oluşumu ve iletiminde kritik rol oynar."
+  },
+  {
+    "id": "tyt-ext-011",
+    "exam": "TYT",
+    "topic": "İnorganik bileşikler",
+    "question": "Aşağıdaki maddelerden hangisi inorganik bileşik grubundadır?",
+    "options": [
+      "Glikoz",
+      "Fosfolipit",
+      "Karbondioksit",
+      "Riboz"
+    ],
+    "answer": 2,
+    "explanation": "Karbondioksit karbon içermesine rağmen inorganik bileşik kabul edilir."
+  },
+  {
+    "id": "tyt-ext-012",
+    "exam": "TYT",
+    "topic": "İnorganik bileşikler",
+    "question": "Buzun sudan daha az yoğun olmasının göllerdeki sucul yaşama sağladığı temel katkı nedir?",
+    "options": [
+      "Gözelerin tamamen buharlaşmasını önler",
+      "Üstte oluşan buz tabakası alttaki suyu yalıtarak yaşamı korur",
+      "Suyun tuzluluğunu sıfırlar",
+      "Bakterilerin fotosentez yapmasını sağlar"
+    ],
+    "answer": 1,
+    "explanation": "Buz üste çıkarak yalıtım sağlar; kışın su altı canlılarının hayatta kalmasına yardımcı olur."
+  },
+  {
+    "id": "tyt-ext-013",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "Aşağıdaki karbonhidratlardan hangisi bir disakkarittir?",
+    "options": [
+      "Fruktoz",
+      "Galaktoz",
+      "Maltoz",
+      "Deoksiriboz"
+    ],
+    "answer": 2,
+    "explanation": "Maltoz iki glikoz molekülünün glikozit bağıyla birleşmesiyle oluşan disakkarittir."
+  },
+  {
+    "id": "tyt-ext-014",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "Bitki hücre duvarının temel yapısal polisakkariti hangisidir?",
+    "options": [
+      "Glikojen",
+      "Nişasta",
+      "Selüloz",
+      "Kitin"
+    ],
+    "answer": 2,
+    "explanation": "Selüloz bitkilerde hücre duvarının ana polisakkaritidir."
+  },
+  {
+    "id": "tyt-ext-015",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "Mantarların hücre duvarında ve eklembacaklıların dış iskeletinde bulunan azotlu polisakkarit hangisidir?",
+    "options": [
+      "İnülin",
+      "Kitin",
+      "Glikojen",
+      "Amiloz"
+    ],
+    "answer": 1,
+    "explanation": "Kitin, azot içeren dayanıklı bir polisakkarittir."
+  },
+  {
+    "id": "tyt-ext-016",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "Nötral yağ (trigliserit) sentezinde bir gliserol molekülüne kaç yağ asidi bağlanır?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Trigliseritler 1 gliserol ve 3 yağ asidinin ester bağlarıyla birleşmesiyle oluşur."
+  },
+  {
+    "id": "tyt-ext-017",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "Doymamış yağ asitlerini doymuş yağ asitlerinden ayıran temel yapısal özellik nedir?",
+    "options": [
+      "Karbon zincirinde çift bağ içermeleri",
+      "Azot atomu taşımamaları",
+      "Suda tamamen çözünmeleri",
+      "Peptit bağı içermeleri"
+    ],
+    "answer": 0,
+    "explanation": "Doymamış yağ asitlerinde karbon atomları arasında en az bir çift bağ bulunur."
+  },
+  {
+    "id": "tyt-ext-018",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "Proteinlerin yapı taşları olan amino asitleri birbirine bağlayan bağ türü hangisidir?",
+    "options": [
+      "Glikozit bağı",
+      "Ester bağı",
+      "Peptit bağı",
+      "Fosfodiester bağı"
+    ],
+    "answer": 2,
+    "explanation": "Amino asitler dehidrasyon senteziyle peptit bağları üzerinden birleşir."
+  },
+  {
+    "id": "tyt-ext-019",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "Yüksek sıcaklık veya aşırı pH değişimiyle proteinin üç boyutlu yapısının bozulmasına ne denir?",
+    "options": [
+      "Replikasyon",
+      "Denatürasyon",
+      "Osmoliz",
+      "Plazmoliz"
+    ],
+    "answer": 1,
+    "explanation": "Denatürasyon proteinin ikincil/üçüncül yapısının bozulmasıdır."
+  },
+  {
+    "id": "tyt-ext-020",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "Aşağıdaki vitaminlerden hangisi suda çözünür?",
+    "options": [
+      "A vitamini",
+      "D vitamini",
+      "C vitamini",
+      "K vitamini"
+    ],
+    "answer": 2,
+    "explanation": "B grubu ve C vitaminleri suda çözünür; A, D, E ve K yağda çözünür."
+  },
+  {
+    "id": "tyt-ext-021",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "Enzimlerin aktif bölgesine bağlanarak substratın bağlanmasını engelleyen moleküllere ne ad verilir?",
+    "options": [
+      "Kofaktör",
+      "İnhibitör",
+      "Holoenzim",
+      "Apoenzim"
+    ],
+    "answer": 1,
+    "explanation": "İnhibitörler enzim aktivitesini azaltır veya durdurur."
+  },
+  {
+    "id": "tyt-ext-022",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "Enzimler kimyasal tepkimelerde aşağıdakilerden hangisini değiştirmez?",
+    "options": [
+      "Tepkimenin başlama hızını",
+      "Aktivasyon enerjisini",
+      "Tepkime sonunda oluşan ürün çeşidini",
+      "Tepkimeye girme süresini"
+    ],
+    "answer": 2,
+    "explanation": "Enzimler aktivasyon enerjisini düşürür ve tepkimeyi hızlandırır; ürün çeşidini veya dengesini değiştirmez."
+  },
+  {
+    "id": "tyt-ext-023",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "ATP molekülünde yüksek enerjili bağlar hangi birimler arasında bulunur?",
+    "options": [
+      "Adenin ile riboz",
+      "Fosfat grupları",
+      "Riboz ile ilk fosfat",
+      "Azotlu baz ile hidrojen"
+    ],
+    "answer": 1,
+    "explanation": "ATP'deki fosfat grupları arasındaki bağlar koparken enerji açığa çıkar."
+  },
+  {
+    "id": "tyt-ext-024",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "DNA molekülünde adenin (A) bazının karşısına hangi baz gelir?",
+    "options": [
+      "Urasil",
+      "Timin",
+      "Guanin",
+      "Sitozin"
+    ],
+    "answer": 1,
+    "explanation": "DNA'da A ile T, G ile C eşleşir."
+  },
+  {
+    "id": "tyt-ext-025",
+    "exam": "TYT",
+    "topic": "Hücre ve organeller",
+    "question": "Prokaryot ve ökaryot hücrelerin ortak özelliklerinden biri hangisidir?",
+    "options": [
+      "Zarlı çekirdek",
+      "Mitokondri",
+      "Ribozom",
+      "Endoplazmik retikulum"
+    ],
+    "answer": 2,
+    "explanation": "Ribozom zarsız bir organeldir ve tüm hücrelerde bulunur."
+  },
+  {
+    "id": "tyt-ext-026",
+    "exam": "TYT",
+    "topic": "Hücre ve organeller",
+    "question": "Hücre içi sindirimden sorumlu olan ve yaşlı organelleri parçalayan organel hangisidir?",
+    "options": [
+      "Golgi aygıtı",
+      "Lizozom",
+      "Sentrozom",
+      "Ribozom"
+    ],
+    "answer": 1,
+    "explanation": "Lizozom hidrolitik enzimler içerir ve ototaji/heterofaji yapar."
+  },
+  {
+    "id": "tyt-ext-027",
+    "exam": "TYT",
+    "topic": "Hücre ve organeller",
+    "question": "Salgı maddelerinin paketlenmesi ve glikoprotein oluşumunda görevli organel hangisidir?",
+    "options": [
+      "Golgi aygıtı",
+      "Peroksizom",
+      "Koful",
+      "Kloroplast"
+    ],
+    "answer": 0,
+    "explanation": "Golgi aygıtı maddeleri işler, paketler ve salgı kofulu oluşturur."
+  },
+  {
+    "id": "tyt-ext-028",
+    "exam": "TYT",
+    "topic": "Hücre ve organeller",
+    "question": "Düz endoplazmik retikulumun hücredeki temel görevlerinden biri hangisidir?",
+    "options": [
+      "Protein sentezi",
+      "Lipit sentezi ve ilaç/toksin detoksifikasyonu",
+      "Fotosentez",
+      "DNA eşlenmesi"
+    ],
+    "answer": 1,
+    "explanation": "Granülsüz ER yağ sentezi, kalsiyum depolama ve zehirlerin zararsızlaştırılmasında rol alır."
+  },
+  {
+    "id": "tyt-ext-029",
+    "exam": "TYT",
+    "topic": "Hücre ve organeller",
+    "question": "Mitokondri ve kloroplastın kendine özgü DNA ve ribozom taşıması hangi görüşü destekler?",
+    "options": [
+      "Hücre teorisinin reddedilmesini",
+      "Endosimbiyoz hipotezini",
+      "Spontane jenerasyonu",
+      "Aktif taşımanın evrimleşmemesini"
+    ],
+    "answer": 1,
+    "explanation": "Endosimbiyoz hipotezine göre bu organeller atalarından gelen prokaryot kökenli yapılardır."
+  },
+  {
+    "id": "tyt-ext-030",
+    "exam": "TYT",
+    "topic": "Hücre ve organeller",
+    "question": "Hayvan hücrelerinde iğ ipliklerinin organizasyonunda görev alan zarsız yapı hangisidir?",
+    "options": [
+      "Sentrozom",
+      "Tonoplast",
+      "Tilakoit",
+      "Kromoplast"
+    ],
+    "answer": 0,
+    "explanation": "Sentrozom (sentriyol çiftleri) hayvan hücrelerinde bölünme sırasında görev alır."
+  },
+  {
+    "id": "tyt-ext-031",
+    "exam": "TYT",
+    "topic": "Hücre ve organeller",
+    "question": "Hücre zarına akıcılık kazandıran ve hayvan zarlarında dayanıklılığı artıran molekül hangisidir?",
+    "options": [
+      "Kolesterol",
+      "Nişasta",
+      "Selüloz",
+      "Kitin"
+    ],
+    "answer": 0,
+    "explanation": "Kolesterol hayvan hücre zarında fosfolipitler arasına girerek akıcılığı dengeler."
+  },
+  {
+    "id": "tyt-ext-032",
+    "exam": "TYT",
+    "topic": "Hücre ve organeller",
+    "question": "Bitki hücrelerinde yaşlandıkça büyüyen ve su/atık depolayan yapı hangisidir?",
+    "options": [
+      "Merkezi koful",
+      "Lizozom",
+      "Sentriyol",
+      "Akrozom"
+    ],
+    "answer": 0,
+    "explanation": "Olgun bitki hücrelerinde merkezi koful hacmin büyük kısmını kaplayabilir."
+  },
+  {
+    "id": "tyt-ext-033",
+    "exam": "TYT",
+    "topic": "Hücre zarından madde geçişleri",
+    "question": "Moleküllerin yoğunluk farkı yönünde, taşıyıcı proteinler aracılığıyla ATP harcanmadan geçmesine ne denir?",
+    "options": [
+      "Aktif taşıma",
+      "Kolaylaştırılmış difüzyon",
+      "Endositoz",
+      "Ekzositoz"
+    ],
+    "answer": 1,
+    "explanation": "Kolaylaştırılmış difüzyon pasif taşımadır; kanal veya taşıyıcı protein kullanılır."
+  },
+  {
+    "id": "tyt-ext-034",
+    "exam": "TYT",
+    "topic": "Hücre zarından madde geçişleri",
+    "question": "Saf suya bırakılan bir hayvan hücresinin su alarak şişmesi ve patlamasına ne ad verilir?",
+    "options": [
+      "Plazmoliz",
+      "Deplazmoliz",
+      "Hemoliz",
+      "Krenasyon"
+    ],
+    "answer": 2,
+    "explanation": "Hipotonik ortamda alyuvar gibi hücrelerin patlaması hemolizdir."
+  },
+  {
+    "id": "tyt-ext-035",
+    "exam": "TYT",
+    "topic": "Hücre zarından madde geçişleri",
+    "question": "Hipertonik ortama konulan bitki hücresinde zarın çeperden uzaklaşması hangi olaydır?",
+    "options": [
+      "Plazmoliz",
+      "Turgor",
+      "Fagositoz",
+      "Pinositoz"
+    ],
+    "answer": 0,
+    "explanation": "Su kaybeden hücrede protoplast büzülür ve çeperden ayrılır."
+  },
+  {
+    "id": "tyt-ext-036",
+    "exam": "TYT",
+    "topic": "Hücre zarından madde geçişleri",
+    "question": "Aktif taşıma ile difüzyonun ortak özelliği hangisidir?",
+    "options": [
+      "ATP harcanması",
+      "Yoğunluk gradyanına ters hareket",
+      "Canlı hücrelerde gerçekleşebilmesi",
+      "Koful oluşumu"
+    ],
+    "answer": 2,
+    "explanation": "Difüzyon cansız ortamlarda da olurken aktif taşıma canlılık ister; ikisi de canlı hücrelerde gerçekleşebilir."
+  },
+  {
+    "id": "tyt-ext-037",
+    "exam": "TYT",
+    "topic": "Hücre zarından madde geçişleri",
+    "question": "Büyük katı partiküllerin yalancı ayaklarla hücre içine alınması hangi olaydır?",
+    "options": [
+      "Pinositoz",
+      "Fagositoz",
+      "Osmoz",
+      "Diyaliz"
+    ],
+    "answer": 1,
+    "explanation": "Fagositoz endositozun katı madde alımına özgü biçimidir."
+  },
+  {
+    "id": "tyt-ext-038",
+    "exam": "TYT",
+    "topic": "Hücre zarından madde geçişleri",
+    "question": "Hücre içindeki sindirim enzimlerinin veya hormonların zarla kaynaşıp dışarı verilmesi hangisidir?",
+    "options": [
+      "Ekzositoz",
+      "Fagositoz",
+      "Basit difüzyon",
+      "Osmoz"
+    ],
+    "answer": 0,
+    "explanation": "Ekzositoz büyük moleküllerin koful aracılığıyla hücre dışına salgılanmasıdır."
+  },
+  {
+    "id": "tyt-ext-039",
+    "exam": "TYT",
+    "topic": "Hücre zarından madde geçişleri",
+    "question": "Hücre duvarına sahip olan canlılarda aşağıdaki geçişlerden hangisi görülmez?",
+    "options": [
+      "Basit difüzyon",
+      "Endositoz",
+      "Ekzositoz",
+      "Osmoz"
+    ],
+    "answer": 1,
+    "explanation": "Sert hücre duvarı endositoz için yalancı ayak/cep oluşumunu engeller."
+  },
+  {
+    "id": "tyt-ext-040",
+    "exam": "TYT",
+    "topic": "Hücre zarından madde geçişleri",
+    "question": "Suyun yarı geçirgen zardan az yoğun ortamdan çok yoğun ortama geçişine ne denir?",
+    "options": [
+      "Osmoz",
+      "Aktif taşıma",
+      "Fagositoz",
+      "Filtreasyon"
+    ],
+    "answer": 0,
+    "explanation": "Osmoz, suyun ozmotik basınç farkına bağlı pasif geçişidir."
+  },
+  {
+    "id": "tyt-ext-041",
+    "exam": "TYT",
+    "topic": "Hücre bölünmeleri",
+    "question": "İnterfazın hangi evresinde DNA kendini eşler?",
+    "options": [
+      "G1",
+      "S",
+      "G2",
+      "Sitokinez"
+    ],
+    "answer": 1,
+    "explanation": "DNA replikasyonu interfazın S (sentez) evresinde gerçekleşir."
+  },
+  {
+    "id": "tyt-ext-042",
+    "exam": "TYT",
+    "topic": "Hücre bölünmeleri",
+    "question": "Mitoz bölünmede kardeş kromatitlerin ayrılıp kutuplara çekildiği evre hangisidir?",
+    "options": [
+      "Profaz",
+      "Metafaz",
+      "Anafaz",
+      "Telofaz"
+    ],
+    "answer": 2,
+    "explanation": "Anafaz evresinde sentromerler bölünür ve kardeş kromatitler zıt kutuplara çekilir."
+  },
+  {
+    "id": "tyt-ext-043",
+    "exam": "TYT",
+    "topic": "Hücre bölünmeleri",
+    "question": "Kromozomların ekvator düzleminde tek sıra halinde dizildiği mitoz evresi hangisidir?",
+    "options": [
+      "Profaz",
+      "Metafaz",
+      "Anafaz",
+      "İnterfaz"
+    ],
+    "answer": 1,
+    "explanation": "Karyotip analizi genellikle kromozomların en net görüldüğü metafaz evresinde yapılır."
+  },
+  {
+    "id": "tyt-ext-044",
+    "exam": "TYT",
+    "topic": "Hücre bölünmeleri",
+    "question": "Bitki hücrelerinde sitokinez sırasında orta lamel (hücre plağı) oluşumunda hangi organel rol oynar?",
+    "options": [
+      "Golgi aygıtı",
+      "Sentrozom",
+      "Ribozom",
+      "Peroksizom"
+    ],
+    "answer": 0,
+    "explanation": "Golgi kesecikleri ekvator düzleminde birleşerek hücre plağını oluşturur."
+  },
+  {
+    "id": "tyt-ext-045",
+    "exam": "TYT",
+    "topic": "Hücre bölünmeleri",
+    "question": "Mayoz I profazında homolog kromozomların yan yana gelerek parça değişimi yapmasına ne denir?",
+    "options": [
+      "Ayrılmama",
+      "Krossing-over",
+      "Sitokinez",
+      "Translokasyon"
+    ],
+    "answer": 1,
+    "explanation": "Krossing-over genetik çeşitliliği artıran önemli bir olaydır."
+  },
+  {
+    "id": "tyt-ext-046",
+    "exam": "TYT",
+    "topic": "Hücre bölünmeleri",
+    "question": "Mayoz bölünme sonucunda oluşan hücrelerin genetik yapısı için hangisi doğrudur?",
+    "options": [
+      "Diploit ve birbirinin aynısıdır",
+      "Haploit ve genetik olarak farklıdır",
+      "Diploit ve mutasyonsuzdur",
+      "Çekirdeksizdir"
+    ],
+    "answer": 1,
+    "explanation": "Mayoz kromozom sayısını yarıya indirir (n) ve çeşitlilik sağlar."
+  },
+  {
+    "id": "tyt-ext-047",
+    "exam": "TYT",
+    "topic": "Hücre bölünmeleri",
+    "question": "Eşeysiz üreme çeşitlerinden biri olan tomurcuklanma hangi canlıda görülebilir?",
+    "options": [
+      "Bira mayası",
+      "İnsan",
+      "Çam ağacı",
+      "Kertenkele"
+    ],
+    "answer": 0,
+    "explanation": "Bira mayası ve hidra gibi canlılarda tomurcuklanmayla üreme görülür."
+  },
+  {
+    "id": "tyt-ext-048",
+    "exam": "TYT",
+    "topic": "Hücre bölünmeleri",
+    "question": "Bitkilerde çelikle veya daldırmayla çoğaltma hangi üreme biçimine örnektir?",
+    "options": [
+      "Vejetatif üreme",
+      "Konjugasyon",
+      "Partenogenez",
+      "Sporlanma"
+    ],
+    "answer": 0,
+    "explanation": "Vejetatif üreme bitkilerde eşeysiz üremenin yaygın bir şeklidir."
+  },
+  {
+    "id": "tyt-ext-049",
+    "exam": "TYT",
+    "topic": "Hücre bölünmeleri",
+    "question": "Mayoz II'nin genel işleyişi hangi bölünmeye benzer?",
+    "options": [
+      "Mitoz bölünmeye",
+      "Konjugasyona",
+      "Amitoza",
+      "Döllenmeye"
+    ],
+    "answer": 0,
+    "explanation": "Mayoz II'de DNA eşlenmesi olmaz ve kardeş kromatitler ayrılır."
+  },
+  {
+    "id": "tyt-ext-050",
+    "exam": "TYT",
+    "topic": "Hücre bölünmeleri",
+    "question": "Kanserli hücrelerin normal doku hücrelerinden temel farklarından biri hangisidir?",
+    "options": [
+      "DNA içermemeleri",
+      "Kontrolsüz ve sürekli bölünmeleri",
+      "ATP üretememeleri",
+      "Hücre zarı taşımamaları"
+    ],
+    "answer": 1,
+    "explanation": "Hücre döngüsü kontrol noktalarının bozulması kontrolsüz bölünmeye yol açar."
+  },
+  {
+    "id": "tyt-ext-051",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "Mendel genetiğinde baskın fenotipli bir bireyin genotipini belirlemek için yapılan çaprazlamaya ne ad verilir?",
+    "options": [
+      "Kontrol (test) çaprazlaması",
+      "Eş baskınlık",
+      "Bağlı gen çaprazlaması",
+      "Poligenik kalıtım"
+    ],
+    "answer": 0,
+    "explanation": "Baskın fenotipli birey çekinik homozigot (aa) bireyle çaprazlanarak genotipi anlaşılır."
+  },
+  {
+    "id": "tyt-ext-052",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "AaBb × AaBb (bağımsız genler) çaprazlamasında fenotip ayrışım oranı nedir?",
+    "options": [
+      "3:1",
+      "9:3:3:1",
+      "1:2:1",
+      "1:1:1:1"
+    ],
+    "answer": 1,
+    "explanation": "İki karakter bakımından heterozigot bireylerin çaprazlamasında 9:3:3:1 fenotip oranı görülür."
+  },
+  {
+    "id": "tyt-ext-053",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "İnsanda AB kan gruplu bir bireyde hangi antijenler bulunur?",
+    "options": [
+      "Yalnız A antijeni",
+      "Yalnız B antijeni",
+      "Hem A hem B antijeni",
+      "Hiçbir antijen bulunmaz"
+    ],
+    "answer": 2,
+    "explanation": "AB kan grubunda eş baskınlık nedeniyle alyuvarda hem A hem B antijeni vardır."
+  },
+  {
+    "id": "tyt-ext-054",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "X kromozomuna bağlı çekinik bir özellik olan renk körlüğü bakımından taşıyıcı annenin genotipi nedir?",
+    "options": [
+      "X^R X^R",
+      "X^R X^r",
+      "X^r X^r",
+      "X^r Y"
+    ],
+    "answer": 1,
+    "explanation": "Taşıyıcı dişi heterozigot (X^R X^r) yapıdadır."
+  },
+  {
+    "id": "tyt-ext-055",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "Babası renk körü olan sağlıklı bir erkeğin renk körlüğü alelini annesinden almış olması beklenir; bunun nedeni nedir?",
+    "options": [
+      "Erkek çocuğa Y kromozomu babadan, X kromozomu anneden gelir",
+      "Renk körlüğü Y kromozomunda taşınır",
+      "Babalarda çekinik gen bulunmaz",
+      "Anneler mutasyon geçirmez"
+    ],
+    "answer": 0,
+    "explanation": "X'e bağlı genler babadan oğula aktarılmaz."
+  },
+  {
+    "id": "tyt-ext-056",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "Akraba evliliklerinde kalıtsal hastalık görülme riskinin artmasının temel sebebi nedir?",
+    "options": [
+      "Baskın alellerin yok olması",
+      "Zararlı çekinik alellerin homozigot halde bir araya gelme ihtimalinin artması",
+      "Kromozom sayısının değişmesi",
+      "Krossing-overin durması"
+    ],
+    "answer": 1,
+    "explanation": "Ortak atadan gelen çekinik hastalık alellerinin eşleşme olasılığı yükselir."
+  },
+  {
+    "id": "tyt-ext-057",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "Aşağıdakilerden hangisi modifikasyona örnektir?",
+    "options": [
+      "Orkinos balığının güneşte bronzlaşması",
+      "Orak hücre anemisi",
+      "Hemofili",
+      "Down sendromu"
+    ],
+    "answer": 0,
+    "explanation": "Çevre etkisiyle gen işleyişinin değişmesi modifikasyondur ve kalıtsal değildir."
+  },
+  {
+    "id": "tyt-ext-058",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "Rh- bir annenin ilk Rh+ bebeğini doğurması durumunda hangi önlem uygulanır?",
+    "options": [
+      "Kan grubu değiştirilir",
+      "Uyuşmazlık iğnesi (anti-D) yapılır",
+      "Antibiyotik verilir",
+      "Diyalize alınır"
+    ],
+    "answer": 1,
+    "explanation": "Annenin bağışıklık sisteminin Rh antijenine karşı antikor üretmesini engellemek için anti-D uygulanır."
+  },
+  {
+    "id": "tyt-ext-059",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "0 (sıfır) kan gruplu bir bireyin genotipi nedir?",
+    "options": [
+      "AA",
+      "A0",
+      "00",
+      "AB"
+    ],
+    "answer": 2,
+    "explanation": "0 aleli çekinik olduğu için fenotipte görülmesi için homozigot (00) olmalıdır."
+  },
+  {
+    "id": "tyt-ext-060",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "Aynı kromozom üzerinde bulunan genlere ne ad verilir?",
+    "options": [
+      "Alel gen",
+      "Bağlı gen",
+      "Eş baskın gen",
+      "Plazmit"
+    ],
+    "answer": 1,
+    "explanation": "Aynı kromozomda yer alan genler bağlı genlerdir."
+  },
+  {
+    "id": "tyt-ext-061",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Binominal adlandırmada ilk kelime hangi taksonomik kategoriyi gösterir?",
+    "options": [
+      "Tür",
+      "Cins",
+      "Familya",
+      "Takım"
+    ],
+    "answer": 1,
+    "explanation": "İkili adlandırmada ilk sözcük cins adı, ikinci sözcük tanımlayıcı addır."
+  },
+  {
+    "id": "tyt-ext-062",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Canlıların sınıflandırılmasında türden aleme doğru gidildikçe aşağıdakilerden hangisi azalır?",
+    "options": [
+      "Birey sayısı",
+      "Ortak gen benzerliği",
+      "Çeşitlilik",
+      "Taksonomik genişlik"
+    ],
+    "answer": 1,
+    "explanation": "Türden aleme doğru gidildikçe akrabalık ve ortak protein/gen benzerliği azalır."
+  },
+  {
+    "id": "tyt-ext-063",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Virüslerin cansız özelliklerinden biri hangisidir?",
+    "options": [
+      "Genetik materyal taşımaları",
+      "Kristalleştirilebilmeleri",
+      "Mutasyon geçirebilmeleri",
+      "Konak hücrede çoğalabilmeleri"
+    ],
+    "answer": 1,
+    "explanation": "Virüsler hücre dışı ortamda kristal hale gelebilir ve metabolik enzim sistemleri yoktur."
+  },
+  {
+    "id": "tyt-ext-064",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Bakterilerde bulunan ve antibiyotik direncinde rol oynayabilen halkasal DNA parçasına ne denir?",
+    "options": [
+      "Sentromer",
+      "Plazmit",
+      "Histon",
+      "Kromatin"
+    ],
+    "answer": 1,
+    "explanation": "Plazmitler bakteriler arasında aktarılabilen küçük DNA halkalarıdır."
+  },
+  {
+    "id": "tyt-ext-065",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Aşağıdaki protista üyelerinden hangisi fotosentez yapabilir?",
+    "options": [
+      "Amipler",
+      "Plazmodyum",
+      "Öglena",
+      "Paramesyum"
+    ],
+    "answer": 2,
+    "explanation": "Öglena kloroplast taşıdığı için ışıkta fotosentez yapabilir."
+  },
+  {
+    "id": "tyt-ext-066",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Mantarlar aleminde yedek besin karbonhidratı hangisidir?",
+    "options": [
+      "Nişasta",
+      "Glikojen",
+      "Selüloz",
+      "Sakkaroz"
+    ],
+    "answer": 1,
+    "explanation": "Mantarlar tıpkı hayvanlar gibi glikojen depolar."
+  },
+  {
+    "id": "tyt-ext-067",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Damarsız tohumsuz bitkilerin tipik bir örneği hangisidir?",
+    "options": [
+      "Kara yosunu",
+      "Eğrelti otu",
+      "Çam",
+      "Meşe"
+    ],
+    "answer": 0,
+    "explanation": "Kara yosunlarında iletim demeti (ksilem/floem) bulunmaz."
+  },
+  {
+    "id": "tyt-ext-068",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Açık tohumlu bitkilerde (gymnosperm) aşağıdakilerden hangisi bulunmaz?",
+    "options": [
+      "Tohum",
+      "İletim demeti",
+      "Gerçek meyve (kapalı ovaryum)",
+      "Klorofil"
+    ],
+    "answer": 2,
+    "explanation": "Açık tohumlularda tohum taslağı karpel içinde kapalı değildir; gerçek meyve oluşmaz."
+  },
+  {
+    "id": "tyt-ext-069",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Omurgalı hayvanlardan hangisinde akciğer solunumu yanında deri solunumu da önemlidir?",
+    "options": [
+      "Kurbağalar",
+      "Kuşlar",
+      "Memeliler",
+      "Sürüngenler"
+    ],
+    "answer": 0,
+    "explanation": "Amfibilerde nemli deri gaz alışverişine katkı sağlar."
+  },
+  {
+    "id": "tyt-ext-070",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Sıcakkanlı (endoterm) omurgalı sınıfları hangileridir?",
+    "options": [
+      "Balıklar ve sürüngenler",
+      "Kuşlar ve memeliler",
+      "Kurbağalar ve sürüngenler",
+      "Balıklar ve kurbağalar"
+    ],
+    "answer": 1,
+    "explanation": "Kuşlar ve memeliler metabolik ısı ile vücut sıcaklığını sabit tutabilir."
+  },
+  {
+    "id": "tyt-ext-071",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Bir besin zincirinde üreticiden son tüketiciye doğru gidildikçe genellikle ne azalır?",
+    "options": [
+      "Biyokütle ve aktarılan enerji",
+      "Birey başına toksin birikimi",
+      "Çevreyle etkileşim",
+      "Solunum atığı"
+    ],
+    "answer": 0,
+    "explanation": "Enerji piramidinde basamak çıktıkça kullanılabilir enerji ve biyokütle azalır."
+  },
+  {
+    "id": "tyt-ext-072",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Biyolojik birikimin (biyomagnifikasyon) en yüksek olduğu basamak hangisidir?",
+    "options": [
+      "Üreticiler",
+      "Birincil tüketiciler",
+      "İkincil tüketiciler",
+      "En üst tüketiciler"
+    ],
+    "answer": 3,
+    "explanation": "Parçalanmayan toksik maddeler besin zincirinin en üstündeki canlılarda birikir."
+  },
+  {
+    "id": "tyt-ext-073",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Ayrıştırıcı (saprofit) organizmaların ekosistemdeki temel görevi nedir?",
+    "options": [
+      "Işık enerjisini kimyasal bağa çevirmek",
+      "Organik atıkları inorganik maddelere dönüştürerek madde döngüsünü sürdürmek",
+      "Oksijen üretimini durdurmak",
+      "Ozon tabakasını kalınlaştırmak"
+    ],
+    "answer": 1,
+    "explanation": "Saprofit bakteriler ve mantarlar mineralleri doğaya geri kazandırır."
+  },
+  {
+    "id": "tyt-ext-074",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Baklagillerin köklerindeki nodüllerde yaşayan Rhizobium bakterileri hangi döngüde görev alır?",
+    "options": [
+      "Azot döngüsü",
+      "Fosfor döngüsü",
+      "Su döngüsü",
+      "Kükürt döngüsü"
+    ],
+    "answer": 0,
+    "explanation": "Azot bağlayıcı bakteriler atmosferdeki N2'yi biyolojik olarak kullanılabilir forma çevirir."
+  },
+  {
+    "id": "tyt-ext-075",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "İki farklı türün aynı kaynağa ihtiyaç duyması sonucu ortaya çıkan ilişki hangisidir?",
+    "options": [
+      "Kommensalizm",
+      "Türler arası rekabet",
+      "Mutualizm",
+      "Saprofitizm"
+    ],
+    "answer": 1,
+    "explanation": "Sınırlı kaynaklar için farklı türlerin yarışması türler arası rekabettir."
+  },
+  {
+    "id": "tyt-ext-076",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Bir türün zarar görmediği, diğerinin fayda sağladığı simbiyotik ilişki hangisidir?",
+    "options": [
+      "Parazitizm",
+      "Kommensalizm",
+      "Mutualizm",
+      "Av-avcı"
+    ],
+    "answer": 1,
+    "explanation": "Kommensalizmde (+ / 0) bir taraf yararlanırken diğer taraf etkilenmez."
+  },
+  {
+    "id": "tyt-ext-077",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Liken birliği hangi iki grubun mutualist ortaklığıyla oluşur?",
+    "options": [
+      "Mantar ve alg/siyanobakteri",
+      "Virüs ve bakteri",
+      "Yosun ve böcek",
+      "Balık ve mercan"
+    ],
+    "answer": 0,
+    "explanation": "Likenlerde mantar su ve mineral korurken fotosentetik ortak besin sağlar."
+  },
+  {
+    "id": "tyt-ext-078",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Atmosferdeki karbondioksit miktarının artması öncelikle hangi küresel soruna katkıda bulunur?",
+    "options": [
+      "Sera etkisinin güçlenmesi",
+      "Yerçekiminin azalması",
+      "Kıtaların birleşmesi",
+      "Gelgitlerin durması"
+    ],
+    "answer": 0,
+    "explanation": "CO2 başlıca sera gazıdır ve küresel ısınmaya yol açar."
+  },
+  {
+    "id": "tyt-ext-079",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Ötrofikasyon sürecinde gölde aşırı alg çoğalmasının ardından zamanla hangi durum görülür?",
+    "options": [
+      "Çözünmüş oksijenin azalması ve balık ölümleri",
+      "Su sıcaklığının sıfırlanması",
+      "Tuzluluğun deniz seviyesine çıkması",
+      "Fotosentezin sonsuza kadar artması"
+    ],
+    "answer": 0,
+    "explanation": "Ölen algleri parçalayan bakteriler oksijeni tüketir ve hipoksi oluşur."
+  },
+  {
+    "id": "tyt-ext-080",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Biyoçeşitliliğin korunması için en etkili yaklaşımlardan biri hangisidir?",
+    "options": [
+      "Habitat parçalanmasını artırmak",
+      "Doğal yaşam alanlarını ve koridorları korumak",
+      "İstilacı türleri kasıtlı yaymak",
+      "Tek tip monokültür tarımı zorunlu kılmak"
+    ],
+    "answer": 1,
+    "explanation": "Habitat bütünlüğünün korunması türlerin devamlılığı için esastır."
+  },
+  {
+    "id": "tyt-ext-081",
+    "exam": "TYT",
+    "topic": "Canlıların ortak özellikleri",
+    "question": "Kemosentez yapan canlılar enerji kaynağı olarak neyi kullanır?",
+    "options": [
+      "Güneş ışığını",
+      "İnorganik maddelerin oksidasyonunu",
+      "Selüloz hidrolizini",
+      "Işık dalga boyunu"
+    ],
+    "answer": 1,
+    "explanation": "Kemosentetik bakteriler H2S, NH3 gibi inorganik maddeleri okside ederek enerji elde eder."
+  },
+  {
+    "id": "tyt-ext-082",
+    "exam": "TYT",
+    "topic": "İnorganik bileşikler",
+    "question": "Vücutta asit-baz dengesinin korunmasına yardımcı olan tampon sistemlerden biri hangisidir?",
+    "options": [
+      "Bikarbonat tamponu",
+      "Glikojen tamponu",
+      "Kitin tamponu",
+      "Riboz tamponu"
+    ],
+    "answer": 0,
+    "explanation": "Kan pH'ının dar aralıkta tutulmasında bikarbonat tampon sistemi görev alır."
+  },
+  {
+    "id": "tyt-ext-083",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "Aşağıdaki karbonhidratlardan hangisi hayvanlarda depo polisakkarittir?",
+    "options": [
+      "Nişasta",
+      "Glikojen",
+      "Selüloz",
+      "Pektin"
+    ],
+    "answer": 1,
+    "explanation": "Hayvanlarda ve mantarlarda glikoz fazlası glikojen olarak depolanır."
+  },
+  {
+    "id": "tyt-ext-084",
+    "exam": "TYT",
+    "topic": "Organik bileşikler",
+    "question": "RNA molekülünde bulunmayan yapı hangisidir?",
+    "options": [
+      "Riboz şekeri",
+      "Fosfat grubu",
+      "Timin bazı",
+      "Urasil bazı"
+    ],
+    "answer": 2,
+    "explanation": "Timin DNA'ya özgüdür; RNA'da timin yerine urasil bulunur."
+  },
+  {
+    "id": "tyt-ext-085",
+    "exam": "TYT",
+    "topic": "Hücre ve organeller",
+    "question": "Hücre iskeleti elemanlarından hangisi hücre şeklinin korunması ve organel taşınmasında görev alır?",
+    "options": [
+      "Mikrotübüller",
+      "Tonoplast",
+      "Klorofil",
+      "Plazmodesma"
+    ],
+    "answer": 0,
+    "explanation": "Mikrotübüller, ara filamentler ve mikrofilamentler hücre iskeletini oluşturur."
+  },
+  {
+    "id": "tyt-ext-086",
+    "exam": "TYT",
+    "topic": "Hücre ve organeller",
+    "question": "Hidrojen peroksiti (H2O2) su ve oksijene parçalayan katalaz enzimini içeren organel hangisidir?",
+    "options": [
+      "Peroksizom",
+      "Ribozom",
+      "Sentrozom",
+      "Vakuol"
+    ],
+    "answer": 0,
+    "explanation": "Peroksizomlar oksidatif tepkimeler ve detoksifikasyonla ilişkilidir."
+  },
+  {
+    "id": "tyt-ext-087",
+    "exam": "TYT",
+    "topic": "Hücre zarından madde geçişleri",
+    "question": "İzotonik ortamdaki bir hücre için hangisi doğrudur?",
+    "options": [
+      "Net su giriş-çıkışı dengededir",
+      "Hücre hızla patlar",
+      "Tamamen plazmolize olur",
+      "ATP üretimi durur"
+    ],
+    "answer": 0,
+    "explanation": "İzotonik ortamda ozmotik basınç eşit olduğundan net hacim değişimi beklenmez."
+  },
+  {
+    "id": "tyt-ext-088",
+    "exam": "TYT",
+    "topic": "Hücre zarından madde geçişleri",
+    "question": "Diyaliz zarından üre ve glikoz geçerken albümin proteininin geçememesi neyi gösterir?",
+    "options": [
+      "Seçici geçirgenliği",
+      "Aktif taşımayı",
+      "Ekzositozu",
+      "Fagositozu"
+    ],
+    "answer": 0,
+    "explanation": "Boyut ve yapı farkı seçici geçirgenlik ilkesiyle ayrımı sağlar."
+  },
+  {
+    "id": "tyt-ext-089",
+    "exam": "TYT",
+    "topic": "Hücre bölünmeleri",
+    "question": "Tetrat ve sinapsis hangi bölünme evresinde görülür?",
+    "options": [
+      "Mitoz profazı",
+      "Mayoz I profazı",
+      "Mayoz II anafazı",
+      "İnterfaz"
+    ],
+    "answer": 1,
+    "explanation": "Homolog kromozomların eşleşmesi ve tetrat oluşumu profaz I'e özgüdür."
+  },
+  {
+    "id": "tyt-ext-090",
+    "exam": "TYT",
+    "topic": "Hücre bölünmeleri",
+    "question": "Bakterilerde görülen konjugasyon olayının temel sonucu nedir?",
+    "options": [
+      "Birey sayısının iki katına çıkması",
+      "Genetik aktarım ile çeşitliliğin artması",
+      "Mayoz bölünme ile spor oluşması",
+      "Hücre duvarının kaybolması"
+    ],
+    "answer": 1,
+    "explanation": "Bakteri konjugasyonu üreme değil, gen aktarımı mekanizmasıdır."
+  },
+  {
+    "id": "tyt-ext-091",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "Aa genotipli bir bireyin oluşturabileceği gamet çeşitleri hangileridir?",
+    "options": [
+      "Yalnız A",
+      "A ve a",
+      "AA ve aa",
+      "Yalnız a"
+    ],
+    "answer": 1,
+    "explanation": "Segregasyon yasasına göre aleller gamete ayrılır; A ve a oluşur."
+  },
+  {
+    "id": "tyt-ext-092",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "İnsanda Y kromozomuna bağlı bir özellik için hangisi doğrudur?",
+    "options": [
+      "Yalnız erkeklerde görülür",
+      "Yalnız dişilerde görülür",
+      "Eş baskın kalıtılır",
+      "Otozomal karakterdir"
+    ],
+    "answer": 0,
+    "explanation": "Y kromozomu yalnızca erkek bireylerde bulunur."
+  },
+  {
+    "id": "tyt-ext-093",
+    "exam": "TYT",
+    "topic": "Kalıtım",
+    "question": "İki heterozigot (Aa) bireyin çaprazlanmasında çekinik fenotipli çocuk olma olasılığı nedir?",
+    "options": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "Aa × Aa çaprazlamasında aa genotip oranı 1/4'tür."
+  },
+  {
+    "id": "tyt-ext-094",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Aşağıdaki canlı gruplarından hangisi ökaryot değildir?",
+    "options": [
+      "Arkeler",
+      "Mantarlar",
+      "Bitkiler",
+      "Hayvanlar"
+    ],
+    "answer": 0,
+    "explanation": "Arkeler ve bakteriler prokaryot hücre yapısına sahiptir."
+  },
+  {
+    "id": "tyt-ext-095",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Kapalı tohumlu bitkilerde (angiosperm) döllenme sonrası tohum taslağı neye dönüşür?",
+    "options": [
+      "Tohuma",
+      "Polene",
+      "Stomaya",
+      "Kök şapkasına"
+    ],
+    "answer": 0,
+    "explanation": "Döllenme sonucunda ovül (tohum taslağı) tohuma, ovaryum ise meyveye gelişir."
+  },
+  {
+    "id": "tyt-ext-096",
+    "exam": "TYT",
+    "topic": "Sınıflandırma",
+    "question": "Süngerler ve sölenterler hangi şube altında değerlendirilir?",
+    "options": [
+      "Omurgasız hayvanlar",
+      "Kuşlar",
+      "Tohumlu bitkiler",
+      "Arkeler"
+    ],
+    "answer": 0,
+    "explanation": "İkisi de omurgasız hayvan gruplarındandır."
+  },
+  {
+    "id": "tyt-ext-097",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Bir ekosistemdeki tüm popülasyonların oluşturduğu topluluğa ne ad verilir?",
+    "options": [
+      "Komünite",
+      "Biyom",
+      "Biyosfer",
+      "Habitat"
+    ],
+    "answer": 0,
+    "explanation": "Farklı türlerin aynı alandaki popülasyonları komüniteyi oluşturur."
+  },
+  {
+    "id": "tyt-ext-098",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Canlının ekosistemdeki işlevine ve beslenme/yaşam rolüne ne ad verilir?",
+    "options": [
+      "Ekolojik niş",
+      "Biyom",
+      "Kromozom",
+      "Fenotip"
+    ],
+    "answer": 0,
+    "explanation": "Ekolojik niş, türün ekosistemdeki görevini ve kaynak kullanım biçimini ifade eder."
+  },
+  {
+    "id": "tyt-ext-099",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Denitrifikasyon bakterilerinin azot döngüsündeki etkisi nedir?",
+    "options": [
+      "Topraktaki nitratı serbest azot gazına (N2) dönüştürmek",
+      "Glikozu selüloza çevirmek",
+      "Oksijen üretmek",
+      "Fosfatı kayalara bağlamak"
+    ],
+    "answer": 0,
+    "explanation": "Denitrifikasyon azotu atmosfere geri döndürür."
+  },
+  {
+    "id": "tyt-ext-100",
+    "exam": "TYT",
+    "topic": "Ekosistem ekolojisi",
+    "question": "Bir popülasyonda doğum ve içe göç oranlarının toplamı, ölüm ve dışa göç oranlarının toplamından büyükse popülasyon nasıl değişir?",
+    "options": [
+      "Büyür",
+      "Sıfırlanır",
+      "Sürekli küçülür",
+      "Türleşir"
+    ],
+    "answer": 0,
+    "explanation": "Girişler çıkışlardan fazlaysa birey sayısı artar."
   }
 ]
