@@ -58,7 +58,7 @@ button,input,select{font:inherit}button{cursor:pointer;color:inherit;border:0}.a
 <button class="secondary" onclick="leaveRoomAndHome()">ODADAN ÇIK</button>
 </div>
 </section>
-<section id="online" class="panel hidden"><button class="back" onclick="cancelOnlineAndHome()">← Ana sayfa</button><span class="tag">ÇEVRİM İÇİ EŞLEŞME</span><h2>Rakip bul</h2><p class="muted">Sınavını seç, aynı sınavı seçen gerçek bir oyuncuyla eşleş.</p><label class="muted" for="onlineExam">Sınav seç:</label><select id="onlineExam" class="field"><option value="TYT">TYT Biyoloji (6 soru)</option><option value="AYT">AYT Biyoloji (13 soru)</option></select><div id="onlineStatus" class="notice" style="margin-top:10px">Hazırsan rakip aramayı başlat.</div><button id="findOpponentBtn" class="primary" onclick="findOnlineOpponent()">RAKİP ARA</button><button id="cancelOpponentBtn" class="secondary hidden" onclick="cancelOnlineSearch()">ARAMAYI İPTAL ET</button></section>
+<section id="online" class="panel hidden"><button class="back" onclick="goHome()">← Ana sayfa</button><span class="tag">ÇEVRİM İÇİ EŞLEŞME</span><h2>Rakip bul</h2><p class="muted">Rastgele oyuncu eşleştirme için hesap sistemi, veritabanı ve gerçek zamanlı sunucu gereklidir.</p><div class="notice">Şu anda gerçek oyuncu havuzu bağlı değil. Sahte rakip göstererek online oynanıyormuş izlenimi vermiyoruz.</div><button class="primary" onclick="alert('Online eşleştirme servisi henüz kurulmadı.')">RAKİP ARA</button></section>
 <section id="league" class="panel hidden"><button class="back" onclick="goHome()">← Ana sayfa</button><span class="tag">OYUNCU İLERLEMESİ</span><h2>🏆 Lig durumun</h2><div class="stat-grid"><div class="stat"><b id="leaguePoints">0</b><small>TOPLAM PUAN</small></div><div class="stat"><b id="gamesPlayed">0</b><small>MAÇ</small></div><div class="stat"><b id="correctTotal">0</b><small>DOĞRU</small></div></div><div id="leagueRows" style="margin-top:12px"></div></section>
 <section id="game" class="panel hidden">
 <div class="question-head"><button class="back" onclick="goHome()">✕ Çık</button><span class="tag" id="gameMode">BOT KAPIŞMASI</span><b id="questionNo">1/6</b></div>
@@ -101,7 +101,7 @@ function renderLeague(){document.getElementById("leaguePoints").textContent=poin
 </script>
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-app.js";
-import { getDatabase, ref, set, get, update, onValue, off, child, runTransaction, remove } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-database.js";
+import { getDatabase, ref, set, get, update, onValue, off, child } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-database.js";
 const firebaseConfig = {
 apiKey: "AIzaSyDcycPIJ2LIXupMqRC1q6Igpq6WT1ZhYCI",
 authDomain: "biozeka-kapismasi.firebaseapp.com",
@@ -117,121 +117,6 @@ const db = getDatabase(app);
 const myId = localStorage.getItem("bz_uid") || ("p_" + Math.random().toString(36).slice(2, 10));
 localStorage.setItem("bz_uid", myId);
 let roomCodeActive = null, isHost = false, roomRefActive = null, mpActive = false, mpFinished = false;
-// Online eşleştirme: mevcut aynı-oda sisteminden ayrı bir Firebase kuyruğu kullanır.
-let onlineSearching = false, onlineQueueRef = null, onlineQueueUnsub = null;
-let onlineMatchId = null, onlineMatchRef = null, onlineMatchUnsub = null, onlineFinished = false;
-function onlineStatus(message) { const el = document.getElementById("onlineStatus"); if (el) el.textContent = message; }
-function setOnlineSearchingUI(active) {
-  document.getElementById("findOpponentBtn")?.classList.toggle("hidden", active);
-  document.getElementById("cancelOpponentBtn")?.classList.toggle("hidden", !active);
-  document.getElementById("onlineExam").disabled = active;
-}
-function stopOnlineListeners() {
-  if (onlineQueueUnsub) { onlineQueueUnsub(); onlineQueueUnsub = null; }
-  if (onlineMatchUnsub) { onlineMatchUnsub(); onlineMatchUnsub = null; }
-}
-function makeOnlineQuestionIds(exam) {
-  const pool = questions.filter(q => q.exam === exam);
-  const count = Math.min(MATCH_COUNTS[exam] || 6, pool.length);
-  return pool.slice().sort(() => Math.random() - .5).slice(0, count).map(q => q.id);
-}
-window.findOnlineOpponent = async function () {
-  if (onlineSearching || onlineMatchId) return;
-  const exam = document.getElementById("onlineExam").value;
-  const questionIds = makeOnlineQuestionIds(exam);
-  if (!questionIds.length) { alert(exam + " için soru bankası yüklenemedi. Birkaç saniye sonra tekrar dene."); return; }
-  onlineSearching = true; setOnlineSearchingUI(true); onlineStatus(exam + " için rakip aranıyor. Bu sınavı seçen başka bir oyuncu bekleniyor...");
-  onlineQueueRef = ref(db, "onlineQueue/" + exam);
-  try {
-    const result = await runTransaction(onlineQueueRef, current => {
-      const q = current || { waitingUid: null, matches: {} };
-      q.matches = q.matches || {};
-      if (q.waitingUid && q.waitingUid !== myId) {
-        const opponentId = q.waitingUid;
-        const matchId = "m_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 8);
-        const shared = { matchId, exam, questionIds, createdAt: Date.now() };
-        q.matches[opponentId] = { ...shared, opponentId: myId };
-        q.matches[myId] = { ...shared, opponentId };
-        q.waitingUid = null; q.waitingAt = null;
-      } else {
-        q.waitingUid = myId; q.waitingAt = Date.now();
-      }
-      return q;
-    }, { applyLocally: false });
-    if (!result.committed) throw new Error("Eşleştirme kuyruğuna yazılamadı.");
-    onlineQueueUnsub = onValue(onlineQueueRef, snap => {
-      if (!onlineSearching) return;
-      const state = snap.val() || {}, found = state.matches && state.matches[myId];
-      if (found && found.matchId) beginOnlineMatch(found);
-    });
-    const state = result.snapshot.val() || {}, found = state.matches && state.matches[myId];
-    if (found && found.matchId) beginOnlineMatch(found);
-  } catch (err) {
-    onlineSearching = false; setOnlineSearchingUI(false);
-    onlineStatus("Rakip arama başlatılamadı: " + (err.message || err));
-  }
-};
-async function beginOnlineMatch(info) {
-  if (!onlineSearching || onlineMatchId) return;
-  onlineSearching = false; onlineMatchId = info.matchId; stopOnlineListeners(); setOnlineSearchingUI(false);
-  onlineStatus("Rakip bulundu! Maç hazırlanıyor...");
-  onlineMatchRef = ref(db, "onlineMatches/" + onlineMatchId);
-  const matchData = { status: "playing", exam: info.exam, questionIds: info.questionIds, createdAt: info.createdAt,
-    players: { [myId]: { score: 0, right: 0, done: false }, [info.opponentId]: { score: 0, right: 0, done: false } } };
-  try {
-    const snap = await get(onlineMatchRef);
-    if (!snap.exists()) await set(onlineMatchRef, matchData);
-    else await update(ref(db, "onlineMatches/" + onlineMatchId + "/players/" + myId), { score: 0, right: 0, done: false });
-    onlineFinished = false;
-    onlineMatchUnsub = onValue(onlineMatchRef, matchSnap => {
-      const data = matchSnap.val(); if (!data) return;
-      const players = data.players || {}, me = players[myId] || {}, opp = players[info.opponentId] || {};
-      document.getElementById("mpBar").classList.remove("hidden");
-      document.getElementById("myScoreLabel").textContent = me.score || 0;
-      document.getElementById("oppScoreLabel").textContent = opp.score || 0;
-      if (onlineFinished && !document.getElementById("finish").classList.contains("hidden")) {
-        const resultText = !opp.done ? "Maçı tamamladın. Rakibin cevaplaması bekleniyor..." : (me.score||0) > (opp.score||0) ? "🎉 KAZANDIN!" : (me.score||0) < (opp.score||0) ? "Rakip kazandı." : "🤝 Berabere!";
-        document.getElementById("finishMessage").textContent = resultText + " Sen: " + (me.score||0) + " · Rakip: " + (opp.score||0) + ". Toplam puanın: " + points + ".";
-      }
-    });
-    startOnlineGame(info);
-  } catch (err) {
-    onlineStatus("Maç açılamadı: " + (err.message || err)); onlineMatchId = null;
-    alert("Online maç başlatılamadı: " + (err.message || err));
-  }
-}
-function startOnlineGame(info) {
-  const byId = Object.fromEntries(questions.map(q => [q.id, q]));
-  round = (info.questionIds || []).map(id => byId[id]).filter(Boolean).map(q => window.shuffleQuestion(q, info.matchId + ":" + q.id));
-  if (!round.length) { alert("Ortak soru listesi bulunamadı. Soru bankası sürümleri iki telefonda aynı olmalı."); return; }
-  lastMode = "ONLINE"; lastExam = info.exam; qIndex = 0; right = 0; locked = false;
-  document.getElementById("gameMode").textContent = "ONLINE KAPIŞMA";
-  document.getElementById("examLabel").textContent = info.exam + " BİYOLOJİ · CANLI RAKİP";
-  document.getElementById("botName").textContent = "🌐 Gerçek oyuncu";
-  document.getElementById("myScoreLabel").textContent = "0"; document.getElementById("oppScoreLabel").textContent = "0";
-  document.getElementById("mpBar").classList.remove("hidden"); openScreen("game"); renderQuestion();
-}
-window.cancelOnlineSearch = async function () {
-  if (!onlineSearching) return;
-  onlineSearching = false; stopOnlineListeners();
-  try { if (onlineQueueRef) await runTransaction(onlineQueueRef, current => { if (!current) return current; if (current.waitingUid === myId) { current.waitingUid = null; current.waitingAt = null; } if (current.matches) delete current.matches[myId]; return current; }, { applyLocally: false }); } catch (_) {}
-  onlineQueueRef = null; setOnlineSearchingUI(false); onlineStatus("Arama iptal edildi. İstediğinde yeniden rakip arayabilirsin.");
-};
-window.cancelOnlineAndHome = async function () { if (onlineSearching) await window.cancelOnlineSearch(); goHome(); };
-const previousOnlineChoose = window.chooseAnswer;
-window.chooseAnswer = function (n, button) {
-  const wasLocked = locked; previousOnlineChoose(n, button);
-  if (!wasLocked && onlineMatchId) update(ref(db, "onlineMatches/" + onlineMatchId + "/players/" + myId), { score: right * 100, right });
-};
-const previousOnlineNext = window.nextQuestion;
-window.nextQuestion = function () {
-  if (onlineMatchId && qIndex === round.length - 1) {
-    onlineFinished = true;
-    update(ref(db, "onlineMatches/" + onlineMatchId + "/players/" + myId), { score: right * 100, right, done: true });
-  }
-  previousOnlineNext();
-};
-
 function genCode() { return String(Math.floor(100000 + Math.random() * 900000)); }
 function getOpponent(players) { if (!players) return null; const entry = Object.entries(players).find(([id]) => id !== myId); return entry ? { id: entry[0], ...entry[1] } : null; }
 window.createRealRoom = async function () {
