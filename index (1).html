@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071426">
+<link id="pwaManifest" rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22BioZeka%20-%20Biyoloji%20Kap%C4%B1%C5%9Fmas%C4%B1%22%2C%22short_name%22%3A%22BioZeka%22%2C%22start_url%22%3A%22.%2Findex.html%22%2C%22scope%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%23071426%22%2C%22theme_color%22%3A%22%23071426%22%7D">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<title>BİOZEKA | Biyoloji Kapışması</title>
+<style>
+:root{--bg:#071426;--panel:#10233d;--panel2:#172e4b;--line:#294765;--cyan:#51e1e8;--blue:#4c8dff;--gold:#ffd166;--green:#53e0a0;--red:#ff7187;--muted:#9fb3ca;--white:#f5f8ff}
+*{box-sizing:border-box}html{background:var(--bg)}body{margin:0;min-height:100vh;color:var(--white);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 50% -15%,#24537a 0,#102642 34%,#071426 72%);padding-bottom:env(safe-area-inset-bottom)}
+button,input,select{font:inherit}button{cursor:pointer;color:inherit;border:0}.app{max-width:540px;margin:auto;padding:15px 15px 32px}.top{display:flex;align-items:center;justify-content:space-between;margin:2px 0 15px}.logo{font-weight:1000;letter-spacing:1.5px;font-size:22px}.logo span{color:var(--cyan)}.top-right{display:flex;gap:7px;align-items:center}.chip{background:#142d49;border:1px solid var(--line);border-radius:99px;padding:8px 11px;font-size:12px;font-weight:800}.hero{position:relative;overflow:hidden;border-radius:25px;padding:22px 20px 21px;background:linear-gradient(135deg,#1b4a70 0%,#122e4e 50%,#1c2c54 100%);border:1px solid #326080;box-shadow:0 18px 45px #0005}.hero:before,.hero:after{content:"";position:absolute;border:1px solid #6beaf333;border-radius:50%;width:210px;height:210px;right:-70px;top:-110px;box-shadow:0 0 0 22px #6beaf311,0 0 0 48px #6beaf309}.hero:after{width:90px;height:90px;right:0;top:90px;border-color:#ffd16644;box-shadow:none}.eyebrow{font-size:10px;letter-spacing:2.2px;color:var(--cyan);font-weight:950}.hero h1{font-size:32px;line-height:1.02;margin:9px 0 8px;max-width:310px}.hero p{color:#c2d6e9;font-size:13px;max-width:290px;line-height:1.5;margin:0}.hero-art{position:absolute;right:16px;bottom:12px;font-size:66px;filter:drop-shadow(0 0 15px #4fe5ed77)}.section-title{margin:21px 2px 10px;font-size:11px;font-weight:950;letter-spacing:1.6px;color:#c7d8eb}.profile{display:flex;align-items:center;gap:12px;padding:12px;background:#10233d;border:1px solid var(--line);border-radius:19px}.avatar{width:62px;height:62px;border-radius:17px;background:linear-gradient(145deg,#235e83,#122d4c);border:2px solid #4bdde4;display:grid;place-items:center;font-size:31px;overflow:hidden;flex:none}.avatar img{width:100%;height:100%;object-fit:cover}.profile-info{min-width:0;flex:1}.profile-info b{display:block;font-size:14px}.profile-info small{color:var(--muted);font-size:11px}.small-btn{background:#244866;border:1px solid #3a6585;border-radius:12px;padding:10px 11px;font-size:10px;font-weight:900}.modes{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mode{min-height:122px;text-align:left;border-radius:18px;padding:14px;background:linear-gradient(145deg,#193958,#10233d);border:1px solid #2a4d6d;box-shadow:0 7px 20px #0002;transition:transform .12s}.mode:active{transform:scale(.975)}.mode .icon{font-size:26px}.mode strong{display:block;font-size:13px;margin:7px 0 3px}.mode small{font-size:10px;color:var(--muted);line-height:1.35}.panel{background:#10233d;border:1px solid var(--line);border-radius:20px;padding:16px;margin-top:14px}.hidden{display:none!important}.back{background:#213e5d;border:1px solid #365a79;padding:9px 12px;border-radius:11px;font-size:12px;font-weight:800;margin-bottom:12px}.tag{display:inline-flex;background:#173e58;color:var(--cyan);border-radius:99px;padding:6px 10px;font-size:10px;font-weight:950;letter-spacing:.7px}.muted{color:var(--muted);font-size:12px;line-height:1.55}.panel h2{font-size:23px;margin:9px 0}.primary{width:100%;padding:14px;border-radius:14px;background:linear-gradient(100deg,#20b9c9,#397ce8);font-weight:950;box-shadow:0 9px 23px #1d9fcb33;margin-top:10px}.secondary{width:100%;padding:12px;border-radius:13px;background:#203e5d;border:1px solid #345b7b;font-weight:850;margin-top:9px}.field{width:100%;padding:13px;background:#08182b;border:1px solid #355674;border-radius:12px;color:white;margin:7px 0}.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:13px}.stat{background:#0b1c30;border:1px solid #284765;border-radius:14px;padding:11px 8px;text-align:center}.stat b{display:block;color:var(--gold);font-size:18px}.stat small{color:var(--muted);font-size:9px}.question-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.progress{height:7px;background:#263e59;border-radius:99px;overflow:hidden;margin:14px 0 16px}.progress>div{height:100%;background:linear-gradient(90deg,var(--cyan),var(--blue));width:0;transition:width .2s}.qtext{font-size:18px;line-height:1.4;font-weight:850;margin:13px 0 17px}.answers{display:grid;gap:9px}.answer{width:100%;text-align:left;padding:13px;border-radius:14px;background:#193451;border:1px solid #355674;font-size:13px;font-weight:700;line-height:1.4}.answer:disabled{opacity:1}.answer.correct{background:#14543f;border-color:var(--green)}.answer.wrong{background:#61283b;border-color:var(--red)}.feedback{margin-top:12px;border-radius:13px;padding:12px;font-size:12px;line-height:1.5}.feedback.good{background:#124633;color:#8df0bf}.feedback.bad{background:#512536;color:#ffabb9}.result{text-align:center;padding:13px 0}.medal{font-size:58px}.score{font-size:38px;color:var(--gold);font-weight:1000}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.list-item{padding:11px 0;border-bottom:1px solid #294765;display:flex;justify-content:space-between;gap:10px;font-size:12px}.notice{padding:12px;border-radius:13px;background:#382f1d;border:1px solid #76603a;color:#f5d99b;font-size:11px;line-height:1.5}.footer{text-align:center;color:#637d98;font-size:10px;margin:23px 0 4px}
+</style>
+</head>
+<body>
+<main class="app">
+<header class="top"><div class="logo">BIO<span>ZEKA</span></div><div class="top-right"><span class="chip">🏆 <b id="topPoints">0</b></span><span class="chip" id="leagueChip">BRONZ</span></div></header>
+<section id="home">
+<div class="hero"><div class="eyebrow">BİLGİNİ GÖSTER • RAKİBİNİ YEN</div><h1>BİYOLOJİ<br>KAPIŞMASI</h1><p>TYT ve AYT biyolojide rakiplerini geç, puanını topla, liginde yüksel.</p><div class="hero-art">🧬</div></div>
+<div class="section-title">OYUNCU KARTIN</div>
+<div class="profile"><div class="avatar" id="avatarBox">🧑‍🔬</div><div class="profile-info"><b id="playerLabel">Biyoloji Savaşçısı</b><small id="profileMeta">Bronz Lig · Seviye 1</small></div><button class="small-btn" onclick="document.getElementById('avatarFile').click()">FOTOĞRAF<br>YÜKLE</button><input id="avatarFile" type="file" accept="image/*" hidden onchange="loadAvatar(event)"></div>
+<div class="section-title">KAPIŞMA MODLARI</div>
+<div class="modes">
+<button class="mode" onclick="startGame('BOT','TYT')"><div class="icon">🤖</div><strong>BOTLARA KARŞI</strong><small>Hemen maça gir, puan kazan</small></button>
+<button class="mode" onclick="openScreen('room')"><div class="icon">📱⚔️</div><strong>AYNI ODA</strong><small>Oda koduyla arkadaşınla yarış</small></button>
+<button class="mode" onclick="openScreen('online')"><div class="icon">🌐</div><strong>ONLINE KAPIŞMA</strong><small>Rastgele gerçek rakip sistemi</small></button>
+<button class="mode" onclick="openScreen('league')"><div class="icon">🏆</div><strong>LİGLER & SIRALAMA</strong><small>Puanını ve gelişimini gör</small></button>
+</div>
+<div class="section-title">SORU BANKASI</div>
+<div class="panel">
+<div class="row"><b>📚 TYT + AYT Biyoloji</b><span class="tag" id="bankStatusTag">AKTİF</span></div>
+<button class="secondary" onclick="startGame('ANTRENMAN','TYT')">TYT antrenmanı başlat</button>
+<button class="secondary" onclick="startGame('ANTRENMAN','AYT')">AYT antrenmanı başlat</button>
+</div>
+</section>
+<section id="room" class="panel hidden">
+<button class="back" onclick="leaveRoomAndHome()">← Ana sayfa</button>
+<span class="tag">ARKADAŞINLA KAPIŞ</span>
+<h2>Aynı oda</h2>
+<p class="muted">İki farklı telefonda aynı 6 haneli kodla bağlanıp eşzamanlı yarışabilirsiniz.</p>
+<div id="roomLobby">
+<div class="row" style="margin:10px 0 6px">
+<label class="muted" for="roomExam">Sınav seç:</label>
+<select id="roomExam" class="field" style="width:auto;margin:0;padding:8px 12px">
+<option value="TYT">TYT Biyoloji (6 soru)</option>
+<option value="AYT">AYT Biyoloji (13 soru)</option>
+</select>
+</div>
+<button class="primary" onclick="createRealRoom()">＋ ODA OLUŞTUR</button>
+<input class="field" id="roomCode" maxlength="6" inputmode="numeric" placeholder="6 haneli oda kodunu gir">
+<button class="secondary" onclick="joinRealRoom()">ODAYA KATIL</button>
+</div>
+<div id="roomWaiting" class="hidden" style="margin-top:12px">
+<div class="notice" style="text-align:center">Oda Kodun<br><b id="activeRoomCode" style="font-size:32px;letter-spacing:5px;color:#fff">------</b></div>
+<p class="muted" id="roomStatusText" style="text-align:center;margin:12px 0">Rakibin odaya katılması bekleniyor...</p>
+<button id="startRoomMatchBtn" class="primary hidden" onclick="startRoomMatch()">MAÇI BAŞLAT →</button>
+<button class="secondary" onclick="leaveRoomAndHome()">ODADAN ÇIK</button>
+</div>
+</section>
+<section id="online" class="panel hidden"><button class="back" onclick="cancelOnlineAndHome()">← Ana sayfa</button><span class="tag">ÇEVRİM İÇİ EŞLEŞME</span><h2>Rakip bul</h2><p class="muted">Sınavını seç, aynı sınavı seçen gerçek bir oyuncuyla eşleş.</p><label class="muted" for="onlineExam">Sınav seç:</label><select id="onlineExam" class="field"><option value="TYT">TYT Biyoloji (6 soru)</option><option value="AYT">AYT Biyoloji (13 soru)</option></select><div id="onlineStatus" class="notice" style="margin-top:10px">Hazırsan rakip aramayı başlat.</div><button id="findOpponentBtn" class="primary" onclick="findOnlineOpponent()">RAKİP ARA</button><button id="cancelOpponentBtn" class="secondary hidden" onclick="cancelOnlineSearch()">ARAMAYI İPTAL ET</button></section>
+<section id="league" class="panel hidden"><button class="back" onclick="goHome()">← Ana sayfa</button><span class="tag">OYUNCU İLERLEMESİ</span><h2>🏆 Lig durumun</h2><div class="stat-grid"><div class="stat"><b id="leaguePoints">0</b><small>TOPLAM PUAN</small></div><div class="stat"><b id="gamesPlayed">0</b><small>MAÇ</small></div><div class="stat"><b id="correctTotal">0</b><small>DOĞRU</small></div></div><div id="leagueRows" style="margin-top:12px"></div></section>
+<section id="game" class="panel hidden">
+<div class="question-head"><button class="back" onclick="goHome()">✕ Çık</button><span class="tag" id="gameMode">BOT KAPIŞMASI</span><b id="questionNo">1/6</b></div>
+<div class="progress"><div id="progressBar"></div></div>
+<div id="mpBar" class="row hidden" style="margin:-6px 0 12px;gap:8px">
+<span class="chip" style="flex:1;text-align:center">Sen: <b id="myScoreLabel">0</b></span>
+<span class="chip" style="flex:1;text-align:center;color:var(--cyan)">Rakip: <b id="oppScoreLabel">0</b></span>
+</div>
+<div class="row"><span class="muted" id="examLabel">TYT BİYOLOJİ</span><span class="chip" id="botName">🤖 Hücre Ustası</span></div>
+<div class="qtext" id="questionText"></div>
+<div class="answers" id="answerList"></div>
+<div id="explanation"></div>
+<button id="nextBtn" class="primary hidden" onclick="nextQuestion()">SONRAKİ SORU →</button>
+</section>
+<section id="finish" class="panel hidden"><div class="result"><div class="medal">🏆</div><h2>Kapışma tamamlandı!</h2><div class="score" id="earnedScore">+0</div><p class="muted" id="finishMessage"></p><button class="primary" onclick="startGame('BOT',lastExam)">TEKRAR KAPIŞ</button><button class="secondary" onclick="goHome()">ANA SAYFAYA DÖN</button></div></section>
+<div class="footer">BİOZEKA • BİYOLOJİ KAPIŞMASI · Mobil prototip</div>
+</main>
+<script>
+const MATCH_COUNTS = { TYT: 6, AYT: 13 };
+const sampleQuestions=[{"id":"tyt-001-1","exam":"TYT","topic":"Canlıların ortak özellikleri","question":"Canlılarda enerji elde etmek için kullanılan temel süreçlerden biri hangisidir?","options":["Hücresel solunum","Kristalleşme","Yoğunlaşma","Buharlaşma"],"answer":0,"explanation":"Hücresel solunumda organik besinlerin kimyasal enerjisi ATP üretiminde kullanılır."},{"id":"tyt-002-1","exam":"TYT","topic":"Canlıların ortak özellikleri","question":"Aşağıdakilerden hangisi tüm canlılarda ortak olarak gerçekleşir?","options":["Fotosentez","Hücresel organizasyon","Aktif yer değiştirme","Çok hücrelilik"],"answer":1,"explanation":"Bütün canlılar hücrelerden oluşur; fotosentez ve aktif yer değiştirme tüm canlılarda görülmez."},{"id":"tyt-003-1","exam":"TYT","topic":"Canlıların ortak özellikleri","question":"Canlıların iç ortamlarını belirli sınırlar içinde dengede tutmasına ne ad verilir?","options":["Adaptasyon","Homeostazi","Mutasyon","Varyasyon"],"answer":1,"explanation":"Homeostazi, iç koşulların belirli sınırlar içinde düzenlenmesidir."},{"id":"tyt-004-1","exam":"TYT","topic":"Canlıların ortak özellikleri","question":"Bir canlının çevresel uyarılara tepki vermesi aşağıdaki özelliklerden hangisiyle ilişkilidir?","options":["Uyarılara cevap","Kristalleşme","Yoğunlaşma","Çözünme"],"answer":0,"explanation":"Canlılar ışık, sıcaklık ve kimyasal maddeler gibi uyaranlara tepki verebilir."},{"id":"tyt-005-1","exam":"TYT","topic":"Canlıların ortak özellikleri","question":"Canlılarda büyüme ve gelişmenin temelinde hangi olay yer alır?","options":["Hücre bölünmesi ve hacim artışı","Yalnız su kaybı","Maddenin donması","Kristal oluşumu"],"answer":0,"explanation":"Büyüme hücre sayısının veya hücre hacminin artmasıyla; gelişme ise yapısal ve işlevsel değişimlerle gerçekleşir."},{"id":"tyt-006-1","exam":"TYT","topic":"İnorganik bileşikler","question":"Enzimlerin çalışması ve vücut sıcaklığının dengelenmesi açısından önemli olan inorganik bileşik hangisidir?","options":["Su","Nişasta","Protein","Trigliserit"],"answer":0,"explanation":"Su iyi bir çözücü ve yüksek özgül ısılı bir bileşiktir; metabolik olaylarda ortam oluşturur."},{"id":"ayt-051-1","exam":"AYT","topic":"Hücresel solunum","question":"Ökaryot hücrelerde glikoliz hangi hücresel bölümde gerçekleşir?","options":["Sitoplazma","Mitokondri matriksi","Mitokondri iç zarı","Çekirdek"],"answer":0,"explanation":"Glikoliz sitoplazmada gerçekleşir ve glikozu pirüvata kadar parçalar."},{"id":"ayt-052-1","exam":"AYT","topic":"Hücresel solunum","question":"Ökaryot hücrelerde Krebs döngüsü mitokondrinin hangi bölümünde gerçekleşir?","options":["Dış zar","İç zar kristaları","Matriks","Zarlar arası boşluk"],"answer":2,"explanation":"Krebs döngüsü enzimleri mitokondri matriksinde bulunur."},{"id":"ayt-053-1","exam":"AYT","topic":"Hücresel solunum","question":"Elektron taşıma sistemi ökaryot hücrelerde mitokondrinin hangi yapısında bulunur?","options":["İç zar","Dış zar","Matriks sıvısı","Zarlar arası boşluğun dış yüzeyi"],"answer":0,"explanation":"Elektron taşıma zinciri ve ATP sentaz mitokondrinin iç zarında yer alır."},{"id":"ayt-054-1","exam":"AYT","topic":"Hücresel solunum","question":"Oksijenli solunumda son elektron alıcısı hangisidir?","options":["Oksijen","Karbondioksit","NAD+","Pirüvat"],"answer":0,"explanation":"Elektron taşıma zincirinin sonunda oksijen elektron ve proton alarak su oluşturur."},{"id":"ayt-055-1","exam":"AYT","topic":"Hücresel solunum","question":"Glikoliz sonucunda bir glikoz molekülünden net kaç ATP elde edilir?","options":["1","2","4","6"],"answer":1,"explanation":"Glikolizde 4 ATP üretilir, 2 ATP harcanır; net kazanç 2 ATP'dir."},{"id":"ayt-059-1","exam":"AYT","topic":"Fotosentez","question":"Fotosentezin ışığa bağımlı tepkimeleri kloroplastın hangi bölümünde gerçekleşir?","options":["Tilakoit zar","Stroma","Dış zar","Sitoplazma"],"answer":0,"explanation":"Fotosistemler, elektron taşıma zinciri ve ATP sentaz tilakoit zar üzerinde bulunur."},{"id":"ayt-060-1","exam":"AYT","topic":"Fotosentez","question":"Calvin döngüsü kloroplastın hangi bölümünde gerçekleşir?","options":["Stroma","Tilakoit lümeni","Dış zar","Granum boşluğu"],"answer":0,"explanation":"Calvin döngüsünün enzimleri kloroplast stromasında bulunur."},{"id":"ayt-061-1","exam":"AYT","topic":"Fotosentez","question":"Fotosentezin ışığa bağımlı tepkimelerinde suyun parçalanması sonucunda hangi gaz açığa çıkar?","options":["Oksijen","Karbondioksit","Azot","Hidrojen sülfür"],"answer":0,"explanation":"Suyun fotolizi elektron, proton ve oksijen oluşturur."},{"id":"ayt-062-1","exam":"AYT","topic":"Fotosentez","question":"Calvin döngüsünde CO₂'nin bağlanmasını katalizleyen enzim hangisidir?","options":["Rubisco","ATP sentaz","Katalaz","Amilaz"],"answer":0,"explanation":"Rubisco, CO₂'nin ribuloz-1,5-bisfosfata bağlanmasını katalizler."},{"id":"ayt-066-1","exam":"AYT","topic":"Genetik şifre","question":"DNA'daki genetik bilginin mRNA'ya aktarılması olayına ne ad verilir?","options":["Transkripsiyon","Translasyon","Replikasyon","Mutasyon"],"answer":0,"explanation":"Transkripsiyonda DNA kalıp zinciri kullanılarak RNA sentezlenir."},{"id":"ayt-067-1","exam":"AYT","topic":"Genetik şifre","question":"mRNA üzerindeki kodonların amino asit dizisine çevrilmesi hangi olaydır?","options":["Translasyon","Transkripsiyon","Replikasyon","Krossing-over"],"answer":0,"explanation":"Translasyon ribozomlarda mRNA kodonlarının amino asit dizisine çevrilmesidir."},{"id":"ayt-068-1","exam":"AYT","topic":"Genetik şifre","question":"Protein sentezinde amino asitleri ribozoma taşıyan RNA çeşidi hangisidir?","options":["tRNA","mRNA","rRNA","miRNA"],"answer":0,"explanation":"tRNA antikodonuyla mRNA kodonunu tanır ve uygun amino asidi ribozoma getirir."},{"id":"ayt-069-1","exam":"AYT","topic":"Genetik şifre","question":"Protein sentezinin başlangıcını çoğunlukla belirleyen mRNA kodonu hangisidir?","options":["AUG","UAA","UAG","UGA"],"answer":0,"explanation":"AUG başlangıç kodonudur ve metiyonin amino asidini kodlar."}];
+let questions=[...sampleQuestions],round=[],qIndex=0,right=0,locked=false,lastExam="TYT",lastMode="BOT";
+let points=Number(localStorage.getItem("bz_points")||0),played=Number(localStorage.getItem("bz_played")||0),correctTotal=Number(localStorage.getItem("bz_correct")||0);
+function league(p){return p>=10000?"EFSANE":p>=6000?"ELMAS":p>=3000?"PLATİN":p>=1500?"ALTIN":p>=500?"GÜMÜŞ":"BRONZ"}
+function refresh(){document.getElementById("topPoints").textContent=points;document.getElementById("leagueChip").textContent=league(points);document.getElementById("profileMeta").textContent=league(points)+" LİG · SEVİYE "+(Math.floor(points/500)+1)}
+function openScreen(id){["home","room","online","league","game","finish"].forEach(x=>document.getElementById(x).classList.add("hidden"));document.getElementById(id).classList.remove("hidden");if(id==="league")renderLeague()}
+function goHome(){openScreen("home");refresh()}
+function loadAvatar(e){const f=e.target.files&&e.target.files[0];if(!f)return;if(!f.type.startsWith("image/")){alert("Lütfen bir görsel dosyası seç.");return}const reader=new FileReader();reader.onload=()=>{document.getElementById("avatarBox").innerHTML='<img alt="Oyuncu avatarı" src="'+reader.result+'">';document.getElementById("playerLabel").textContent="Özel Avatar";try{localStorage.setItem("bz_avatar",reader.result)}catch(err){}};reader.readAsDataURL(f)}
+(function restoreAvatar(){const a=localStorage.getItem("bz_avatar");if(a)document.getElementById("avatarBox").innerHTML='<img alt="Oyuncu avatarı" src="'+a+'">';refresh()})();
+function normalizeBank(raw){const list=Array.isArray(raw)?raw:(raw&&Array.isArray(raw.questions)?raw.questions:[]);return list.map((q,i)=>({id:q.id||("q-"+i),exam:String(q.exam||"TYT").toUpperCase(),topic:q.topic||"Biyoloji",question:q.question||"",options:Array.isArray(q.options)?q.options:[],answer:Number.isInteger(q.answer)?q.answer:0,explanation:q.explanation||""})).filter(q=>q.question&&q.options.length>=2)}
+async function loadExternalBank(){try{const res=await fetch("./biozeka_500_soru_bankasi.json?v="+Date.now(),{cache:"no-store"});if(!res.ok)return;const data=await res.json();const list=normalizeBank(data);if(list.length){questions=list;const tag=document.getElementById("bankStatusTag");if(tag)tag.textContent=list.length+" SORU"}}catch(_){}}
+loadExternalBank();
+function shuffleQuestion(q,seedStr){const indexed=q.options.map((text,idx)=>({text,isCorrect:idx===q.answer}));let seed=0;if(seedStr){for(let i=0;i<seedStr.length;i++)seed=(seed*31+seedStr.charCodeAt(i))>>>0}const rand=()=>{if(!seedStr)return Math.random();seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};for(let i=indexed.length-1;i>0;i--){const j=Math.floor(rand()*(i+1));[indexed[i],indexed[j]]=[indexed[j],indexed[i]]}return{...q,options:indexed.map(x=>x.text),answer:indexed.findIndex(x=>x.isCorrect)}}
+window.shuffleQuestion=shuffleQuestion;
+function startGame(mode,exam){lastMode=mode;lastExam=exam;let pool=questions.filter(q=>q.exam===exam);if(!pool.length){alert(exam+" için yüklü soru bulunamadı.");return}const targetCount=MATCH_COUNTS[exam]||6;const count=Math.min(targetCount,pool.length);pool=pool.sort(()=>Math.random()-.5).slice(0,count).map(q=>shuffleQuestion(q));round=pool;qIndex=0;right=0;locked=false;document.getElementById("mpBar").classList.add("hidden");document.getElementById("gameMode").textContent=mode==="BOT"?"BOT KAPIŞMASI":"ANTRENMAN";document.getElementById("examLabel").textContent=exam+" BİYOLOJİ · "+(mode==="BOT"?"🤖 Hücre Ustası":"SERBEST ANTRENMAN");document.getElementById("botName").textContent=mode==="BOT"?"🤖 Hücre Ustası":"🎯 Pratik";openScreen("game");renderQuestion()}
+function renderQuestion(){locked=false;const q=round[qIndex];document.getElementById("questionNo").textContent=(qIndex+1)+"/"+round.length;document.getElementById("progressBar").style.width=(qIndex/round.length*100)+"%";document.getElementById("questionText").textContent=q.question;document.getElementById("explanation").innerHTML="";document.getElementById("nextBtn").classList.add("hidden");const box=document.getElementById("answerList");box.innerHTML="";q.options.forEach((opt,i)=>{const b=document.createElement("button");b.className="answer";b.textContent=String.fromCharCode(65+i)+") "+opt;b.onclick=()=>chooseAnswer(i,b);box.appendChild(b)})}
+function chooseAnswer(n,button){if(locked)return;locked=true;const q=round[qIndex],buttons=[...document.querySelectorAll(".answer")],ok=n===q.answer;if(ok)right++;buttons.forEach((b,i)=>{b.disabled=true;if(i===q.answer)b.classList.add("correct")});if(!ok)button.classList.add("wrong");const feedback=document.getElementById("explanation");feedback.innerHTML='<div class="feedback '+(ok?"good":"bad")+'">'+(ok?"✓ HARİKA! DOĞRU CEVAP":"✕ YANLIŞ CEVAP · DOĞRUSU: "+String.fromCharCode(65+q.answer))+'<br>'+escapeHTML(q.explanation)+'</div>';document.getElementById("nextBtn").classList.remove("hidden");document.getElementById("nextBtn").textContent=qIndex===round.length-1?"SONUÇLARI GÖR →":"SONRAKİ SORU →"}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function nextQuestion(){qIndex++;if(qIndex<round.length){renderQuestion();return}const earned=right*100;points+=earned;played++;correctTotal+=right;localStorage.setItem("bz_points",points);localStorage.setItem("bz_played",played);localStorage.setItem("bz_correct",correctTotal);refresh();document.getElementById("earnedScore").textContent="+"+earned+" PUAN";document.getElementById("finishMessage").textContent=round.length+" soruda "+right+" doğru yaptın. Toplam puanın "+points+". Lig: "+league(points)+".";openScreen("finish")}
+function renderLeague(){document.getElementById("leaguePoints").textContent=points;document.getElementById("gamesPlayed").textContent=played;document.getElementById("correctTotal").textContent=correctTotal;const levels=[["Bronz",0],["Gümüş",500],["Altın",1500],["Platin",3000],["Elmas",6000],["Efsane",10000]];document.getElementById("leagueRows").innerHTML=levels.map(([n,p])=>'<div class="list-item"><span>'+(points>=p?"✓ ":"")+n+' Lig</span><b>'+p.toLocaleString("tr-TR")+' puan</b></div>').join("")}
+</script>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-app.js";
+import { getDatabase, ref, set, get, update, onValue, off, child, runTransaction, remove } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-database.js";
+const firebaseConfig = {
+apiKey: "AIzaSyDcycPIJ2LIXupMqRC1q6Igpq6WT1ZhYCI",
+authDomain: "biozeka-kapismasi.firebaseapp.com",
+databaseURL: "https://biozeka-kapismasi-default-rtdb.europe-west1.firebasedatabase.app",
+projectId: "biozeka-kapismasi",
+storageBucket: "biozeka-kapismasi.firebasestorage.app",
+messagingSenderId: "633396104285",
+appId: "1:633396104285:web:25df57daae64f05011d1b4",
+measurementId: "G-C6GRDVVV1E"
+};
+const app = initializeApp(firebaseConfig);
+const db = getDatabase(app);
+const myId = localStorage.getItem("bz_uid") || ("p_" + Math.random().toString(36).slice(2, 10));
+localStorage.setItem("bz_uid", myId);
+let roomCodeActive = null, isHost = false, roomRefActive = null, mpActive = false, mpFinished = false;
+// Online eşleştirme: mevcut aynı-oda sisteminden ayrı bir Firebase kuyruğu kullanır.
+let onlineSearching = false, onlineQueueRef = null, onlineQueueUnsub = null;
+let onlineMatchId = null, onlineMatchRef = null, onlineMatchUnsub = null, onlineFinished = false;
+function onlineStatus(message) { const el = document.getElementById("onlineStatus"); if (el) el.textContent = message; }
+function setOnlineSearchingUI(active) {
+  document.getElementById("findOpponentBtn")?.classList.toggle("hidden", active);
+  document.getElementById("cancelOpponentBtn")?.classList.toggle("hidden", !active);
+  document.getElementById("onlineExam").disabled = active;
+}
+function stopOnlineListeners() {
+  if (onlineQueueUnsub) { onlineQueueUnsub(); onlineQueueUnsub = null; }
+  if (onlineMatchUnsub) { onlineMatchUnsub(); onlineMatchUnsub = null; }
+}
+function makeOnlineQuestionIds(exam) {
+  const pool = questions.filter(q => q.exam === exam);
+  const count = Math.min(MATCH_COUNTS[exam] || 6, pool.length);
+  return pool.slice().sort(() => Math.random() - .5).slice(0, count).map(q => q.id);
+}
+window.findOnlineOpponent = async function () {
+  if (onlineSearching || onlineMatchId) return;
+  const exam = document.getElementById("onlineExam").value;
+  const questionIds = makeOnlineQuestionIds(exam);
+  if (!questionIds.length) { alert(exam + " için soru bankası yüklenemedi. Birkaç saniye sonra tekrar dene."); return; }
+  onlineSearching = true; setOnlineSearchingUI(true); onlineStatus(exam + " için rakip aranıyor. Bu sınavı seçen başka bir oyuncu bekleniyor...");
+  onlineQueueRef = ref(db, "onlineQueue/" + exam);
+  try {
+    const result = await runTransaction(onlineQueueRef, current => {
+      const q = current || { waitingUid: null, matches: {} };
+      q.matches = q.matches || {};
+      if (q.waitingUid && q.waitingUid !== myId) {
+        const opponentId = q.waitingUid;
+        const matchId = "m_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 8);
+        const shared = { matchId, exam, questionIds, createdAt: Date.now() };
+        q.matches[opponentId] = { ...shared, opponentId: myId };
+        q.matches[myId] = { ...shared, opponentId };
+        q.waitingUid = null; q.waitingAt = null;
+      } else {
+        q.waitingUid = myId; q.waitingAt = Date.now();
+      }
+      return q;
+    }, { applyLocally: false });
+    if (!result.committed) throw new Error("Eşleştirme kuyruğuna yazılamadı.");
+    onlineQueueUnsub = onValue(onlineQueueRef, snap => {
+      if (!onlineSearching) return;
+      const state = snap.val() || {}, found = state.matches && state.matches[myId];
+      if (found && found.matchId) beginOnlineMatch(found);
+    });
+    const state = result.snapshot.val() || {}, found = state.matches && state.matches[myId];
+    if (found && found.matchId) beginOnlineMatch(found);
+  } catch (err) {
+    onlineSearching = false; setOnlineSearchingUI(false);
+    onlineStatus("Rakip arama başlatılamadı: " + (err.message || err));
+  }
+};
+async function beginOnlineMatch(info) {
+  if (!onlineSearching || onlineMatchId) return;
+  onlineSearching = false; onlineMatchId = info.matchId; stopOnlineListeners(); setOnlineSearchingUI(false);
+  onlineStatus("Rakip bulundu! Maç hazırlanıyor...");
+  onlineMatchRef = ref(db, "onlineMatches/" + onlineMatchId);
+  const matchData = { status: "playing", exam: info.exam, questionIds: info.questionIds, createdAt: info.createdAt,
+    players: { [myId]: { score: 0, right: 0, done: false }, [info.opponentId]: { score: 0, right: 0, done: false } } };
+  try {
+    const snap = await get(onlineMatchRef);
+    if (!snap.exists()) await set(onlineMatchRef, matchData);
+    else await update(ref(db, "onlineMatches/" + onlineMatchId + "/players/" + myId), { score: 0, right: 0, done: false });
+    onlineFinished = false;
+    onlineMatchUnsub = onValue(onlineMatchRef, matchSnap => {
+      const data = matchSnap.val(); if (!data) return;
+      const players = data.players || {}, me = players[myId] || {}, opp = players[info.opponentId] || {};
+      document.getElementById("mpBar").classList.remove("hidden");
+      document.getElementById("myScoreLabel").textContent = me.score || 0;
+      document.getElementById("oppScoreLabel").textContent = opp.score || 0;
+      if (onlineFinished && !document.getElementById("finish").classList.contains("hidden")) {
+        const resultText = !opp.done ? "Maçı tamamladın. Rakibin cevaplaması bekleniyor..." : (me.score||0) > (opp.score||0) ? "🎉 KAZANDIN!" : (me.score||0) < (opp.score||0) ? "Rakip kazandı." : "🤝 Berabere!";
+        document.getElementById("finishMessage").textContent = resultText + " Sen: " + (me.score||0) + " · Rakip: " + (opp.score||0) + ". Toplam puanın: " + points + ".";
+      }
+    });
+    startOnlineGame(info);
+  } catch (err) {
+    onlineStatus("Maç açılamadı: " + (err.message || err)); onlineMatchId = null;
+    alert("Online maç başlatılamadı: " + (err.message || err));
+  }
+}
+function startOnlineGame(info) {
+  const byId = Object.fromEntries(questions.map(q => [q.id, q]));
+  round = (info.questionIds || []).map(id => byId[id]).filter(Boolean).map(q => window.shuffleQuestion(q, info.matchId + ":" + q.id));
+  if (!round.length) { alert("Ortak soru listesi bulunamadı. Soru bankası sürümleri iki telefonda aynı olmalı."); return; }
+  lastMode = "ONLINE"; lastExam = info.exam; qIndex = 0; right = 0; locked = false;
+  document.getElementById("gameMode").textContent = "ONLINE KAPIŞMA";
+  document.getElementById("examLabel").textContent = info.exam + " BİYOLOJİ · CANLI RAKİP";
+  document.getElementById("botName").textContent = "🌐 Gerçek oyuncu";
+  document.getElementById("myScoreLabel").textContent = "0"; document.getElementById("oppScoreLabel").textContent = "0";
+  document.getElementById("mpBar").classList.remove("hidden"); openScreen("game"); renderQuestion();
+}
+window.cancelOnlineSearch = async function () {
+  if (!onlineSearching) return;
+  onlineSearching = false; stopOnlineListeners();
+  try { if (onlineQueueRef) await runTransaction(onlineQueueRef, current => { if (!current) return current; if (current.waitingUid === myId) { current.waitingUid = null; current.waitingAt = null; } if (current.matches) delete current.matches[myId]; return current; }, { applyLocally: false }); } catch (_) {}
+  onlineQueueRef = null; setOnlineSearchingUI(false); onlineStatus("Arama iptal edildi. İstediğinde yeniden rakip arayabilirsin.");
+};
+window.cancelOnlineAndHome = async function () { if (onlineSearching) await window.cancelOnlineSearch(); goHome(); };
+const previousOnlineChoose = window.chooseAnswer;
+window.chooseAnswer = function (n, button) {
+  const wasLocked = locked; previousOnlineChoose(n, button);
+  if (!wasLocked && onlineMatchId) update(ref(db, "onlineMatches/" + onlineMatchId + "/players/" + myId), { score: right * 100, right });
+};
+const previousOnlineNext = window.nextQuestion;
+window.nextQuestion = function () {
+  if (onlineMatchId && qIndex === round.length - 1) {
+    onlineFinished = true;
+    update(ref(db, "onlineMatches/" + onlineMatchId + "/players/" + myId), { score: right * 100, right, done: true });
+  }
+  previousOnlineNext();
+};
+
+function genCode() { return String(Math.floor(100000 + Math.random() * 900000)); }
+function getOpponent(players) { if (!players) return null; const entry = Object.entries(players).find(([id]) => id !== myId); return entry ? { id: entry[0], ...entry[1] } : null; }
+window.createRealRoom = async function () {
+try {
+const exam = document.getElementById("roomExam")?.value || "TYT";
+const pool = questions.filter(q => q.exam === exam);
+if (!pool.length) { alert(exam + " için soru bulunamadı."); return; }
+const targetCount = MATCH_COUNTS[exam] || 6;
+const count = Math.min(targetCount, pool.length);
+const selectedIds = pool.sort(() => Math.random() - 0.5).slice(0, count).map(q => q.id);
+let code = genCode(), check = await get(child(ref(db), "rooms/" + code));
+while (check.exists()) { code = genCode(); check = await get(child(ref(db), "rooms/" + code)); }
+roomCodeActive = code; isHost = true; mpActive = true; mpFinished = false; roomRefActive = ref(db, "rooms/" + code);
+await set(roomRefActive, { createdAt: Date.now(), status: "waiting", exam, hostId: myId, questionIds: selectedIds, players: { [myId]: { role: "host", score: 0, right: 0, done: false } } });
+showWaitingRoom(code, true); listenRoom();
+} catch (err) { alert("Oda oluşturulamadı:\n" + err.message); }
+};
+window.joinRealRoom = async function () {
+const code = document.getElementById("roomCode").value.trim();
+if (!/^\d{6}$/.test(code)) { alert("Lütfen 6 haneli oda kodunu gir."); return; }
+try {
+const snap = await get(child(ref(db), "rooms/" + code));
+if (!snap.exists()) { alert("Bu kodda bir oda bulunamadı."); return; }
+const data = snap.val();
+const playerCount = data.players ? Object.keys(data.players).length : 0;
+if (playerCount >= 2 && !(data.players && data.players[myId])) { alert("Bu oda dolu (en fazla 2 oyuncu)."); return; }
+roomCodeActive = code; isHost = data.hostId === myId; mpActive = true; mpFinished = false; roomRefActive = ref(db, "rooms/" + code);
+await update(ref(db, "rooms/" + code + "/players/" + myId), { role: isHost ? "host" : "guest", score: 0, right: 0, done: false });
+showWaitingRoom(code, isHost); listenRoom();
+} catch (err) { alert("Odaya katılınamadı:\n" + err.message); }
+};
+function showWaitingRoom(code, hostFlag) {
+document.getElementById("roomLobby").classList.add("hidden");
+document.getElementById("roomWaiting").classList.remove("hidden");
+document.getElementById("activeRoomCode").textContent = code;
+const startBtn = document.getElementById("startRoomMatchBtn");
+startBtn.classList.toggle("hidden", !hostFlag); startBtn.disabled = true;
+document.getElementById("roomStatusText").textContent = hostFlag ? "Rakibin odaya katılması bekleniyor..." : "Odaya bağlandın! Oda sahibinin maçı başlatması bekleniyor...";
+}
+function listenRoom() {
+if (!roomRefActive) return;
+onValue(roomRefActive, (snap) => {
+if (!snap.exists()) return;
+const data = snap.val(), players = data.players || {}, me = players[myId] || { score: 0, right: 0, done: false }, opp = getOpponent(players);
+if (data.status === "waiting" && opp) {
+document.getElementById("roomStatusText").textContent = isHost ? "✓ Rakip bağlandı! Maçı başlatabilirsin." : "✓ Oda sahibine bağlandın! Maçın başlaması bekleniyor...";
+if (isHost) document.getElementById("startRoomMatchBtn").disabled = false;
+}
+if (data.status === "playing") {
+if (document.getElementById("game").classList.contains("hidden") && !mpFinished) startSyncedMatch(data);
+document.getElementById("mpBar").classList.remove("hidden");
+document.getElementById("myScoreLabel").textContent = me.score || 0;
+document.getElementById("oppScoreLabel").textContent = opp ? (opp.score || 0) : 0;
+}
+if (mpFinished && opp) updateFinishComparison(me, opp);
+});
+}
+window.startRoomMatch = async function () { if (!isHost || !roomRefActive) return; await update(roomRefActive, { status: "playing" }); };
+function startSyncedMatch(data) {
+lastMode = "ROOM"; lastExam = data.exam || "TYT";
+const byId = Object.fromEntries(questions.map(q => [q.id, q]));
+round = (data.questionIds || []).map(id => byId[id]).filter(Boolean).map(q => window.shuffleQuestion(q, (roomCodeActive || "") + ":" + q.id));
+if (!round.length) { alert("Soru listesi eşleşmedi."); return; }
+qIndex = 0; right = 0; locked = false;
+document.getElementById("gameMode").textContent = "AYNI ODA (" + roomCodeActive + ")";
+document.getElementById("examLabel").textContent = lastExam + " BİYOLOJİ · CANLI KAPIŞMA";
+document.getElementById("botName").textContent = "⚔️ Rakip";
+document.getElementById("mpBar").classList.remove("hidden");
+openScreen("game"); renderQuestion();
+}
+const origChooseAnswer = window.chooseAnswer;
+window.chooseAnswer = function (n, button) {
+const wasLocked = locked; origChooseAnswer(n, button);
+if (!wasLocked && mpActive && roomCodeActive) update(ref(db, "rooms/" + roomCodeActive + "/players/" + myId), { score: right * 100, right });
+};
+const origNextQuestion = window.nextQuestion;
+window.nextQuestion = function () {
+if (mpActive && qIndex === round.length - 1) {
+mpFinished = true;
+update(ref(db, "rooms/" + roomCodeActive + "/players/" + myId), { score: right * 100, right, done: true });
+}
+origNextQuestion();
+};
+function updateFinishComparison(me, opp) {
+if (document.getElementById("finish").classList.contains("hidden")) return;
+const myS = me.score || 0, opS = opp.score || 0;
+if (!opp.done) { document.getElementById("finishMessage").textContent = `Sen bitirdin (${myS} puan). Rakip henüz oynuyor (şu an ${opS} puan)...`; return; }
+const resultText = myS > opS ? "🎉 KAZANDIN!" : myS < opS ? "Rakip kazandı." : "🤝 Berabere!";
+document.getElementById("finishMessage").textContent = `${resultText} Sen: ${myS} puan · Rakip: ${opS} puan. Toplam puanın: ${points}.`;
+}
+window.leaveRoomAndHome = function () {
+if (roomRefActive) off(roomRefActive);
+roomRefActive = null; roomCodeActive = null; isHost = false; mpActive = false; mpFinished = false;
+document.getElementById("roomLobby").classList.remove("hidden"); document.getElementById("roomWaiting").classList.add("hidden"); document.getElementById("mpBar").classList.add("hidden"); goHome();
+};
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+window.addEventListener("load", () => { navigator.serviceWorker.register("./sw.js").catch(() => {}); });
+}
+</script>
+</body>
+</html>
